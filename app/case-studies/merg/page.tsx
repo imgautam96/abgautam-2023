@@ -127,7 +127,7 @@ const Merg = () => {
           </div>
         </div>
 
-        <p className="mt-48 text-center text-supportRed">
+        <p className="mt-48 text-center text-supportRed text-body2">
           Note: Due to non-disclosure agreement, I am limited in the amount of
           work I can present.
         </p>
@@ -196,7 +196,188 @@ const Merg = () => {
             Difficulty in managing multiple meetings, agendas and content.
           </div>
         </div>
+
+        <h1 className="text-heading3 font-crimsonText mt-48">Figuring out</h1>
+
+        <div className="flex gap-12 justify-between mt-24">
+          <div className="w-7/12">
+            <Image
+              src="/images/mergInitial.png"
+              width={0}
+              height={0}
+              sizes="100"
+              style={{ width: "100%", height: "auto" }}
+              alt="merg1"
+            />
+          </div>
+          <div className="w-5/12">
+            <h2 className="text-heading4 font-crimsonText">Initial Concept</h2>
+            <p className="text-body1 mt-6 ">
+              We started with creating a foundation to start with.
+            </p>
+            <p className="text-body1 mt-6">
+              Based on the foundation, We began to iterate the initial concept
+              to figure out the possibilities.
+            </p>
+          </div>
+        </div>
+
+        <div className="flex gap-12 justify-between mt-24">
+          <div className="w-5/12">
+            <h2 className="text-heading4 font-crimsonText">Flow-1</h2>
+            <p className="text-body1 mt-6 ">This flow mainly focuses on the</p>
+          </div>
+          <div className="w-7/12">
+            <Image
+              src="/images/merg1.png"
+              width={0}
+              height={0}
+              sizes="100"
+              style={{ width: "100%", height: "auto" }}
+              alt="merg1"
+            />
+          </div>
+        </div>
+
+        <div className="flex gap-12 justify-between mt-24">
+          <div className="w-7/12">
+            <Image
+              src="/images/merg2.png"
+              width={0}
+              height={0}
+              sizes="100"
+              style={{ width: "100%", height: "auto" }}
+              alt="merg1"
+            />
+          </div>
+          <div className="w-5/12">
+            <h2 className="text-heading4 font-crimsonText">Flow-2</h2>
+            <p className="text-body1 mt-6 ">
+              We began to ideate on the initial concepts and came up with few
+              flows to work with.
+            </p>
+          </div>
+        </div>
+
+        <div className="flex gap-12 justify-between mt-24">
+          <div className="w-5/12">
+            <h2 className="text-heading4 font-crimsonText">Flow-3</h2>
+            <p className="text-body1 mt-6 ">
+              We began to ideate on the initial concepts and came up with few
+              flows to work with.
+            </p>
+          </div>
+          <div className="w-7/12">
+            <Image
+              src="/images/merg3.png"
+              width={0}
+              height={0}
+              sizes="100"
+              style={{ width: "100%", height: "auto" }}
+              alt="merg1"
+            />
+          </div>
+        </div>
+
+        <h1 className="text-heading3 font-crimsonText mt-48">User Testing</h1>
+
+        <p className="text-body1 mt-6">
+          We tested the above flows with our initial test users via prototype
+          and later on in the UAT environment and learned that most of them were
+          able to easily use flow 1 and 2.
+        </p>
+        <p className="text-body1 mt-12">
+          To simplify things even further, We combined flow 1 and 2 and created
+          an intermediate flow which we called it as “flow 1.5” and tested it
+          again with the users.
+        </p>
+
+        <div className="mx-auto mt-12">
+          <Image
+            width={0}
+            height={0}
+            sizes="100"
+            style={{ width: "100%", height: "auto" }}
+            alt="megamerg"
+            src="/images/mergMega.png"
+          />
+        </div>
+
+        <h1 className="text-heading3 font-crimsonText mt-48">Templates Flow</h1>
+
+        <p className="text-body1 mt-6">
+          Below is an overview map for templates scenario.
+        </p>
+
+        <div className="mx-auto mt-12">
+          <Image
+            width={0}
+            height={0}
+            sizes="100"
+            style={{ width: "100%", height: "auto" }}
+            alt="mergTemplateFlow"
+            src="/images/mergTemplateFlow.png"
+          />
+        </div>
+
+        <h1 className="text-heading3 font-crimsonText mt-48">The Solution</h1>
+
+        <p className="text-body1 mt-6">
+          Templates allows the advisors to save huge amount of time in doing
+          repetitive tasks such as scheduling weekly meetings and agendas and
+          also managing the content.
+        </p>
+
+        <div className="mx-auto mt-12">
+          <Image
+            width={0}
+            height={0}
+            sizes="100"
+            style={{ width: "100%", height: "auto" }}
+            alt="mergTemplateFlow"
+            src="/images/featured1.png"
+          />
+        </div>
+
+        <h1 className="text-heading3 font-crimsonText mt-48">Results</h1>
+
+        <ol className="mt-8 list-decimal ml-8">
+          <li className="text-body1">Achieved a time efficient experience.</li>
+          <li className="text-body1">
+            Vastly reduced the amount of Repetitive actions.
+          </li>
+          <li className="text-body1">
+            Simplified the management of meetings and agenda items.
+          </li>
+        </ol>
+
+        <h1 className="text-heading3 font-crimsonText mt-48">Design handoff</h1>
+
+        <p className="text-body1 mt-6">
+          To keep design and development aligned, I worked closely with testing
+          team to validate the design quality and we keep weekly demo meetings
+          with product team for feedback.
+        </p>
+        <p className="text-body1 mt-6">
+          In order to maintain consistency, We maintained a design system for
+          the product which we update regularly whenever there was any feedback
+          or any new requirement was proposed.
+        </p>
+
+        <div className="mx-auto mt-12">
+          <Image
+            width={0}
+            height={0}
+            sizes="100vw"
+            style={{ width: "100%", height: "auto" }}
+            alt="mergTemplateFlow"
+            src="/images/mergLive.png"
+          />
+        </div>
       </section>
+      <h1 className="text-decorative1 font-crimsonText m-72 text-center">
+        Thank you! Any questions?
+      </h1>
     </>
   );
 };
