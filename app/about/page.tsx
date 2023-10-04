@@ -10,13 +10,11 @@ const About = () => {
           className={`${DEFAULT_MARGIN} mx-auto flex  pt-56 pb-40 justify-between`}
         >
           <div className="w-4/12 ">
-            <h1 className="text-decorative3 font-crimsonText mb-6">
+            <h1 className="text-temp font-karla mb-6">
               <span className="font-bold">Abhishek Gautam.</span>
             </h1>
             <div className="border-2 mb-6 w-8/12"></div>
-            <p className="text-decorative8">
-              Product Designer based in New Delhi.
-            </p>
+            <p className="text-temp">Product Designer based in New Delhi.</p>
             <p className="text-body1 pt-4">
               Hello! I love to solve complex problems and enjoy creating
               seamless experiences across digital products.
@@ -37,9 +35,9 @@ const About = () => {
       <section className={`${DEFAULT_MARGIN} mx-auto flex  my-40`}>
         <div className="flex flex-col justify-center items-center ">
           <div>
-            <h1 className=" text-textGrey text-decorative7 ">My Story</h1>
+            <h1 className=" text-textGrey text-temp ">My Story</h1>
             <h1
-              className="font-crimsonText text-textBlack text-heading1 mt-10"
+              className="font-karla text-textBlack text-heading1 mt-10"
               style={{ lineHeight: "4.5rem" }}
             >
               Graduated as an <br />
@@ -137,7 +135,7 @@ const About = () => {
             />
           </div>
           <div className="w-5/12 text-textWhite  ml-44">
-            <h1 className="text-heading1 font-crimsonText mb-6">
+            <h1 className="text-heading1 font-karla mb-6">
               What makes me feel alive?
             </h1>
 

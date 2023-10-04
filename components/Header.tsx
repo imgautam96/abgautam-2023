@@ -23,13 +23,14 @@ const Header = () => {
   const showHeader = scrollPosition > 150 ? "bg-bgGrey1 border border-UI2" : "";
 
   return (
-    <header
-      className={`fixed w-full ${showHeader} transition ${checkIfHeaderIsWhite()} `}
-    >
-      <nav className={`${DEFAULT_MARGIN} mx-auto flex`}>
-        <div className="flex lg:flex-1">
+    // <header
+    // className={`fixed w-full ${showHeader} transition ${checkIfHeaderIsWhite()} `}
+    <div className="w-full flex justify-center">
+      <nav
+        className={`${DEFAULT_MARGIN} z-[1000000000000] mt-6 flex  fixed rounded-[0.25rem] border border-1 border-[#E0E0E0] items-center backdrop-blur-[100px] `}
+      >
+        <div className="flex lg:flex-1 items-center gap-4">
           <Link href="/" className="-m-1.5 p-1.5">
-            <span className="sr-only">Your Company</span>
             <Image
               className="h-8 w-auto"
               src="/svgs/logo.svg"
@@ -38,21 +39,22 @@ const Header = () => {
               alt="NextSvg"
             />
           </Link>
+          <span className="text-button text-brandPrimary font-karla">
+            UX & Product Designer.
+          </span>
         </div>
-        <Link href="/work" className="text-button ">
-          Work
-        </Link>
+
         {/* <Link href="/process" className="text-button">
           Process
         </Link> */}
-        <Link href="/about" className="text-button">
+        <Link href="/about" className="text-button text-textBlack font-karla">
           About
         </Link>
-        <Link href="/contact" className="text-button">
+        <Link href="/contact" className="text-button text-textBlack font-karla">
           Contact
         </Link>
       </nav>
-    </header>
+    </div>
   );
 };
 

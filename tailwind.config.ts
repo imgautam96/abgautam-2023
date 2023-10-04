@@ -50,22 +50,25 @@ const config: Config = {
       heading1: [
         "3rem",
         {
-          fontWeight: 400,
+          fontWeight: 300,
           lineHeight: "3.5rem",
+          letterSpacing: "-0.09rem",
         },
       ],
       heading2: [
         "2.5rem",
         {
-          fontWeight: 400,
-          lineHeight: "3.5rem",
+          fontWeight: 300,
+          lineHeight: "4.5rem",
+          letterSpacing: "-0.075rem",
         },
       ],
       heading3: [
         "2rem",
         {
-          fontWeight: 400,
+          fontWeight: 300,
           lineHeight: "2.5rem",
+          letterSpacing: "-0.06rem",
         },
       ],
       heading4: [
@@ -73,29 +76,37 @@ const config: Config = {
         {
           fontWeight: 400,
           lineHeight: "1.5rem",
+          letterSpacing: "-0.045rem",
         },
       ],
       // BODY
       body1: [
         "1.125rem",
         {
-          fontWeight: 300,
-          lineHeight: "2.25rem",
+          fontWeight: 400,
+          lineHeight: "1.5rem",
         },
       ],
       body2: [
+        "1.125rem",
+        {
+          fontWeight: 300,
+          lineHeight: "1.6875rem",
+        },
+      ],
+      body3: [
         "0.875rem",
         {
           fontWeight: 300,
-          lineHeight: "1.75rem",
+          lineHeight: "1.3125rem",
         },
       ],
       // BUTTON
       button: [
-        "0.875rem",
+        "1.125rem",
         {
           fontWeight: 400,
-          lineHeight: "1.75rem",
+          lineHeight: "1.5rem",
         },
       ],
       // CAPTION
@@ -103,76 +114,19 @@ const config: Config = {
         "0.75rem",
         {
           fontWeight: 300,
-          lineHeight: "normal",
+          lineHeight: "1rem",
         },
       ],
-      // DECORATIVE
-      decorative1: [
-        "5rem",
-        {
-          fontWeight: 400,
-          lineHeight: "5rem",
-        },
-      ],
-      decorative2: [
-        "3.5rem",
-        {
-          fontWeight: 700,
-          lineHeight: "3.5rem",
-        },
-      ],
-      decorative3: [
-        "3.5rem",
-        {
-          fontWeight: 400,
-          lineHeight: "3.5rem",
-        },
-      ],
-      decorative4: [
-        "3rem",
-        {
-          fontWeight: 700,
-          lineHeight: "4.5rem",
-        },
-      ],
-      decorative5: [
-        "3rem",
+      temp: [
+        "6rem",
         {
           fontWeight: 600,
-          lineHeight: "3.5rem",
-        },
-      ],
-      decorative6: [
-        "2rem",
-        {
-          fontWeight: 400,
-          lineHeight: "3.5rem",
-        },
-      ],
-      decorative7: [
-        "2rem",
-        {
-          fontWeight: 300,
-          lineHeight: "normal",
-        },
-      ],
-      decorative8: [
-        "1.5rem",
-        {
-          fontWeight: 400,
-          lineHeight: "2.25rem",
-        },
-      ],
-      decorative9: [
-        "1rem",
-        {
-          fontWeight: 400,
-          lineHeight: "1.5rem",
+          // lineHeight: "1rem",
         },
       ],
     },
     fontFamily: {
-      crimsonText: "Crimson Text, sans-serif",
+      karla: "Karla, sans-serif",
       robotoMono: "Roboto Mono, sans-serif",
     },
     boxShadow: {

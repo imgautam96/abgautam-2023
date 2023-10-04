@@ -43,11 +43,11 @@ const ClientCarousel = () => {
               fill="#272727"
             />
           </svg>
-          <p className="text-black mt-6">{currentSlide.text}</p>
+          <p className="text-black text-body2 mt-6">{currentSlide.text}</p>
 
           <div className="mt-16">
-            <p className="font-crimsonText font-bold"> {currentSlide.author}</p>
-            <p className="text-black text-body2"> {currentSlide.company}</p>
+            <p className="font-karla font-bold"> {currentSlide.author}</p>
+            <p className="text-black text-body3"> {currentSlide.company}</p>
           </div>
         </div>
       </div>
