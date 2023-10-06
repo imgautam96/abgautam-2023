@@ -69,7 +69,7 @@ const Home = () => {
               Abhishek is a digital designer who loves to design innovative and
               user centric experiences for digital products and services.
             </p>
-            <button className="mt-12 p-3 w-36 text-button text-textWhite bg-brandPrimary">
+            <button className="mt-12 p-3 w-36 text-button text-textWhite bg-brandPrimary rounded-sm">
               View work
             </button>
           </div>

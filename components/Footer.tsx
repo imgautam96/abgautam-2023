@@ -1,9 +1,9 @@
-import React from "react";
+import Image from "next/image";
 
 const Footer = () => {
   return (
-    <div className="flex flex-col items-center bg-neutral-900 text-center text-textWhite bg-bgBlack">
-      <div className="container px-6 pt-6">
+    <div className="flex flex-col items-center bg-neutral-900 text-center text-textWhite bg-bgLight">
+      {/* <div className="container px-6 pt-6">
         <div className="mb-6 flex justify-center">
           <a
             href="#!"
@@ -150,16 +150,41 @@ const Footer = () => {
             on an upcoming project? Reach out today.
           </p>
         </div>
-      </div>
+      </div> */}
 
+      <div className="py-24 w-1/3">
+        <h1 className="text-heading2 text-center text-textBlack font-karla">
+          Ready to collaborate?
+        </h1>
+
+        <p className="text-body3 text-center text-textBlack mt-3 w-9/12 mx-auto">
+          To explore more about my work and upcoming projects, please reach out
+          via email and I'll be delighted to connect with you.
+        </p>
+
+        <button className="bg-brandPrimary px-4 py-2 mt-6 font-karla text-button rounded-sm">
+          Reach out today
+        </button>
+      </div>
       <div
-        className="w-full p-4 text-center"
+        className="w-full p-8 text-center  bg-bgBlack text-body3 text-textGrey flex items-center justify-between px-72"
         // style="background-color: rgba(0, 0, 0, 0.2)"
       >
-        © 2023 Copyright:
-        <a className="text-white" href="https://tailwind-elements.com/">
-          Tailwind Elements
-        </a>
+        <div className="flex gap-6 ">
+          <Image
+            src="/svgs/linkedIn.svg"
+            width={24}
+            height={24}
+            alt="Linkedin"
+          />
+          <Image
+            src="/svgs/behance.svg"
+            width={24}
+            height={24}
+            alt="Linkedin"
+          />
+        </div>
+        <p>Copyright © 2023 abgautam - All Rights Reserved.</p>
       </div>
     </div>
   );

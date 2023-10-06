@@ -1,27 +1,27 @@
-"use client";
+// "use client";
 
-import React, { useState, useEffect } from "react";
+// import React, { useState, useEffect } from "react";
 
-export const useScrollHeight = () => {
-  const [scrollPosition, setScrollPosition] = useState(window.scrollY);
+// export const useScrollHeight = () => {
+//   const [scrollPosition, setScrollPosition] = useState(window.scrollY);
 
-  const debounceFunction = (callback: any = () => {}, delay: number) => {
-    let timeout: any;
-    return (...args: any) => {
-      clearTimeout(timeout);
-      timeout = setTimeout(() => {
-        callback(...args);
-      }, delay);
-    };
-  };
+//   const debounceFunction = (callback: any = () => {}, delay: number) => {
+//     let timeout: any;
+//     return (...args: any) => {
+//       clearTimeout(timeout);
+//       timeout = setTimeout(() => {
+//         callback(...args);
+//       }, delay);
+//     };
+//   };
 
-  useEffect(() => {
-    window.addEventListener("scroll", () => setScrollPosition(window.scrollY));
+//   useEffect(() => {
+//     window.addEventListener("scroll", () => setScrollPosition(window.scrollY));
 
-    return () => {
-      window.removeEventListener("scroll", () => {});
-    };
-  }, []);
+//     return () => {
+//       window.removeEventListener("scroll", () => {});
+//     };
+//   }, []);
 
-  return { scrollPosition };
-};
+//   return { scrollPosition };
+// };
