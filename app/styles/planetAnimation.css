@@ -1,0 +1,35 @@
+.planetContainer {
+  display: flex;
+  justify-content: center;
+}
+.orbit {
+  width: 220px;
+  height: 220px;
+  position: absolute;
+  border-radius: 100%;
+  border: 1px solid #e3e3e3;
+  margin: -35px auto;
+  animation: orbit 12.81216s linear infinite;
+}
+.planet {
+  background: #e3e3e3;
+  width: 150px;
+  height: 150px;
+  border-radius: 100%;
+}
+
+.moon {
+  background: #57705c;
+  width: 20px;
+  height: 20px;
+  border-radius: 100%;
+  margin: 20px;
+  position: relative;
+  /* top: 10px; */
+}
+
+@keyframes orbit {
+  to {
+    transform: rotate(360deg);
+  }
+}

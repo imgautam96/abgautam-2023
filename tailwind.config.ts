@@ -39,7 +39,7 @@ const config: Config = {
       supportRed: "#FF3A50",
       // TEXT
       textBlack: "#272727",
-      textGrey: "#CCCCCC",
+      textGrey: "#A6A6A6",
       textWhite: "#FFFFFF",
       // UI
       UI1: "#F4F4F4",
@@ -47,36 +47,28 @@ const config: Config = {
     },
     fontSize: {
       // HEADING
-      heading1: [
-        "3rem",
-        {
-          fontWeight: 300,
-          lineHeight: "3.5rem",
-          letterSpacing: "-0.09rem",
-        },
-      ],
-      heading2: [
+      headingLarge: [
         "2.5rem",
         {
           fontWeight: 300,
-          lineHeight: "4.5rem",
+          lineHeight: "2.5rem",
           letterSpacing: "-0.075rem",
         },
       ],
-      heading3: [
+      headingMedium: [
         "2rem",
         {
           fontWeight: 300,
-          lineHeight: "2.5rem",
+          lineHeight: "3rem",
           letterSpacing: "-0.06rem",
         },
       ],
-      heading4: [
-        "1.5rem",
+
+      subHeading: [
+        "1.125rem",
         {
           fontWeight: 400,
-          lineHeight: "1.5rem",
-          letterSpacing: "-0.045rem",
+          lineHeight: "2rem",
         },
       ],
       // BODY
@@ -90,43 +82,43 @@ const config: Config = {
       body2: [
         "1.125rem",
         {
-          fontWeight: 300,
+          fontWeight: 400,
           lineHeight: "1.6875rem",
         },
       ],
       body3: [
         "0.875rem",
         {
-          fontWeight: 300,
+          fontWeight: 400,
           lineHeight: "1.3125rem",
         },
       ],
-      // BUTTON
-      button: [
-        "1.125rem",
-        {
-          fontWeight: 400,
-          lineHeight: "1.5rem",
-        },
-      ],
+
       // CAPTION
       caption: [
-        "0.75rem",
+        "0.875rem",
         {
-          fontWeight: 300,
-          lineHeight: "1rem",
+          fontWeight: 400,
+          lineHeight: "1.125rem",
         },
       ],
-      temp: [
-        "6rem",
+      captionSmall: [
+        "0.75rem",
         {
-          fontWeight: 600,
-          // lineHeight: "1rem",
+          fontWeight: 400,
+          lineHeight: "1",
+        },
+      ],
+      navButton: [
+        "0.75rem",
+        {
+          fontWeight: 400,
+          lineHeight: "1rem",
         },
       ],
     },
     fontFamily: {
-      karla: "Karla, sans-serif",
+      IBM: "IBM Plex Mono, sans-serif",
       robotoMono: "Roboto Mono, sans-serif",
     },
     boxShadow: {
@@ -137,6 +129,16 @@ const config: Config = {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
         "gradient-conic":
           "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
+      },
+      keyframes: {
+        typeWriter: {
+          "0%": { width: "0", visibility: "hidden" },
+          "100%": { width: "100%", visibility: "visible" },
+        },
+        // zoom: {
+        //   "0%": { transform: "scale(1.1)" },
+        //   "100%": { transform: "scale(1)" },
+        // },
       },
     },
   },

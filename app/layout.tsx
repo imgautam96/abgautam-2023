@@ -4,7 +4,7 @@ import "./globals.css";
 import Footer from "../components/Footer";
 import Header from "../components/Header";
 import type { Metadata } from "next";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 
 export const metadata: Metadata = {
   title: "Abhishek Gautam",
@@ -16,32 +16,62 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
+  const [scrollHeight, setScrollHeight] = useState(0);
+
+  const scrollTop = () => {
+    document.body.scrollTop = 0; // For Safari
+    document.documentElement.scrollTop = 0;
+  };
+
   useEffect(() => {
-    // On page load or when changing themes, best to add inline in `head` to avoid FOUC
-    if (
-      localStorage.theme === "dark" ||
-      (!("theme" in localStorage) &&
-        window.matchMedia("(prefers-color-scheme: dark)").matches)
-    ) {
-      document.documentElement.classList.add("dark");
-    } else {
-      document.documentElement.classList.remove("dark");
+    if (typeof window !== undefined) {
+      window.addEventListener("scroll", () => {
+        setScrollHeight(window.scrollY);
+      });
     }
 
-    // Whenever the user explicitly chooses light mode
-    localStorage.theme = "light";
-
-    // Whenever the user explicitly chooses dark mode
-    localStorage.theme = "dark";
-
-    // Whenever the user explicitly chooses to respect the OS preference
-    localStorage.removeItem("theme");
+    return () => {
+      removeEventListener("scroll", () => {});
+    };
   }, []);
+
+  const isScrollTopVisible = scrollHeight > 700;
+
   return (
-    <html lang="en">
-      <body className="font-robotoMono bg-bgLight">
+    <html
+      lang="en"
+      className="transition-all"
+      style={{ scrollBehavior: "smooth" }}
+    >
+      <head>
+        <title>Abhishek Gautam</title>
+      </head>
+      <body className="font-robotoMono bg-bgLight ">
         <Header />
         {children}
+        {isScrollTopVisible && (
+          <button
+            onClick={scrollTop}
+            className="p-4 z-50 bg-bgGrey2 rounded-[2px] border border-UI2 fixed bottom-12 right-16"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="8"
+              height="12"
+              viewBox="0 0 10 12"
+              fill="none"
+              className="rotate-180"
+            >
+              <path
+                d="M5 0.666504V11.3332M5 11.3332L9 7.33317M5 11.3332L1 7.33317"
+                stroke="#57705C"
+                stroke-width="1.3"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        )}
         <Footer />
       </body>
     </html>
