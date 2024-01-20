@@ -1,5 +1,6 @@
 import { DEFAULT_MARGIN } from "@/app/styles/constants";
 import { Reveal } from "@/components/Animations";
+import SectionHeading from "@/components/SectionHeading";
 import Image from "next/image";
 import React from "react";
 
@@ -7,7 +8,7 @@ const Merg = () => {
   return (
     <>
       {/* HERO SECTION */}
-      <div className="pt-20"></div>
+      <div className="pt-16"></div>
       <div
         style={{
           backgroundImage: 'url("/images/mergBG.png")',
@@ -16,183 +17,164 @@ const Merg = () => {
           backgroundPosition: "left",
           backgroundColor: "",
         }}
-        className="bg-caseStudiesMergDefault"
+        className="bg-caseStudiesMergDefault md:block xs:hidden"
       >
         <section
-          className={`${DEFAULT_MARGIN} mx-auto flex h-[60rem] justify-between items-center text-textWhite `}
+          className={`${DEFAULT_MARGIN} mx-auto flex md:h-[60rem] xs:h-full justify-between items-center text-textWhite `}
         >
-          <div className="w-4/12 relative left-[44rem]">
+          <div className="md:w-5/12  relative md:left-[36rem] xs:w-full xs:left-0">
             <Reveal>
-              <div>
-                <h1 className="text-headingLarge font-extralight font-IBM uppercase">
-                  Merg(Templates)
-                </h1>
-                <div className="border border-1 mt-6 "></div>
-                <p
-                  style={{ opacity: 0.4 }}
-                  className="text-subHeading uppercase font-IBM mt-6 text-textWhite"
-                >
-                  PRODUCT DESIGN
-                </p>
-              </div>
+              <SectionHeading
+                title="Merg"
+                titleColor="text-textGrey"
+                description="Simplified advisor virtual collaboration "
+              />
             </Reveal>
           </div>
         </section>
       </div>
 
-      {/* BRIEF */}
-      <div className="bg-bgGrey1 py-40">
-        <Reveal>
-          <h1 className="text-brandPrimary text-headingMedium font-IBM text-center">
-            PROJECT BRIEF
-          </h1>
-        </Reveal>
-        <Reveal>
-          <p className="text-body3 text-textGrey text-center w-7/12 mx-auto mt-6">
-            Templates experience is an all-encompassing solution meticulously
-            crafted to streamline tasks, reclaim valuable time, and, most
-            importantly, elevate the client-advisor relationship to its fullest
-            potential.
-          </p>
-        </Reveal>
+      {/* HIDDEN AT MD AND VISIBLE AT XS */}
+      <div className="bg-caseStudiesMergDefault md:hidden xs:block">
+        <section
+          className={`${DEFAULT_MARGIN} mx-auto flex h-[30rem]  justify-between items-center text-textWhite `}
+        >
+          <div className="md:w-5/12  relative md:left-[36rem] xs:w-full xs:left-0">
+            <Reveal>
+              <SectionHeading
+                title="Merg"
+                titleColor="text-textGrey"
+                description="Simplified advisor virtual collaboration "
+              />
+            </Reveal>
+          </div>
+        </section>
       </div>
 
-      {/* MY ROLE */}
-      <section className={`${DEFAULT_MARGIN} mx-auto pt-16 pb-56  `}>
+      {/* SUMMARY */}
+      <section className={`${DEFAULT_MARGIN} mx-auto pt-32 pb-36  `}>
         <Reveal>
-          <h1 className="text-brandPrimary text-headingMedium font-IBM text-center my-16">
-            MY CONTRIBUTIONS
-          </h1>
-        </Reveal>
-        <Reveal>
-          <h1 className="text-subHeading text-textBlack font-IBM uppercase">
-            My Role
-          </h1>
+          <SectionHeading title="Summary" description="What is Merg?" />
         </Reveal>
 
-        <Reveal>
-          <p className="text-body3 text-textGrey mt-3">
-            As a designer with multiple hats, I was working closely with
-            developers, business analysts, testers, marketing team and also the
-            business owners.
-          </p>
-        </Reveal>
+        <div className="md:flex md:flex-row justify-between xs:flex-col">
+          <div className="md:w-[60%] flex flex-col justify-between">
+            <div>
+              <Reveal>
+                <h1 className="text-subHeading font-IBM  uppercase">Intro</h1>
+              </Reveal>
+              <Reveal>
+                <p className="text-body3 mt-3 text-textGrey">
+                  Merg is an all-encompassing solution meticulously crafted to
+                  streamline tasks, reclaim valuable time, and, most
+                  importantly, elevate the client-advisor relationship to its
+                  fullest potential.
+                </p>
+              </Reveal>
+            </div>
 
-        <Reveal>
-          <p className="text-body3 text-textGrey mt-6">
-            My work consisted of conducting research, taking feedback, document,
-            design, prototype and test the requirements for the templates
-            experience.
-          </p>
-        </Reveal>
-
-        <Reveal>
-          <div className="flex gap-6 mt-12">
-            <div className="px-4 py-2 border border-brandSecondary2">
-              <p className="text-body3 text-brandPrimary ">Product Design</p>
-            </div>
-            <div className="px-4 py-2 border border-brandSecondary2">
-              <p className="text-body3 text-brandPrimary">UX </p>
-            </div>
-            <div className="px-4 py-2 border border-brandSecondary2">
-              <p className="text-body3 text-brandPrimary">Research</p>
-            </div>
-            <div className="px-4 py-2 border border-brandSecondary2">
-              <p className="text-body3 text-brandPrimary">IA</p>
-            </div>
-            <div className="px-4 py-2 border border-brandSecondary2">
-              <p className="text-body3 text-brandPrimary">UX Writing</p>
-            </div>
-            <div className="px-4 py-2 border border-brandSecondary2">
-              <p className="text-body3 text-brandPrimary">Prototyping</p>
-            </div>
+            <Image
+              width={0}
+              height={0}
+              className="rounded md:py-0 xs:py-6"
+              sizes="100"
+              style={{ width: "100%", height: "auto" }}
+              alt="mergTemplateFlow"
+              src="/gifs/mergPreview.gif"
+            />
           </div>
-        </Reveal>
+          <div className="md:w-[36%]">
+            <Reveal>
+              <h1 className="text-subHeading font-IBM uppercase">My Role</h1>
+            </Reveal>
 
-        <Reveal>
-          <h1 className="text-subHeading font-IBM mt-24 uppercase">
-            Key Responsibilities
-          </h1>
-        </Reveal>
+            <Reveal>
+              <p className="text-captionSmall text-brandPrimary mt-4">
+                Product Design | Research | IA | UX Copy | Prototyping
+              </p>
+            </Reveal>
+            <Reveal>
+              <p className="text-body3 mt-2 text-textGrey">
+                My work consisted of conducting research, taking feedback,
+                document, design, prototype and test the requirements for the
+                templates experience. Designed an end-to -end product experience
+                while wearing multiple hats, closely worked with devs,
+                designers, marketing and external teams.
+              </p>
+            </Reveal>
 
-        <Reveal>
-          <ol className="mt-3 list-disc ml-5 text-textGrey">
-            <li className="text-body3">
-              High and low level design requirements.
-            </li>
-            <li className="text-body3">
-              Conducting market research and propose possible design solutions.
-            </li>
-            <li className="text-body3">
-              Improving the existing IA for the product
-            </li>
-            <li className="text-body3">
-              Improving the existing design system.
-            </li>
-            <li className="text-body3">
-              Created lo-fi wireframes based on initial feedback from
-              stakeholders.
-            </li>
-            <li className="text-body3">
-              Designed mockups and created highly interactive prototypes for
-              User testing.
-            </li>
-          </ol>
-        </Reveal>
+            <Reveal>
+              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+                Time frame
+              </h1>
+            </Reveal>
+            <Reveal>
+              <p className="text-body3 mt-3 text-textGrey">
+                Facilitated multiple design sprints in the span of 5 weeks and
+                iterating on the flows to achieve the best scenarios.
+              </p>
+            </Reveal>
 
-        <Reveal>
-          <h1 className="text-subHeading font-IBM mt-24 uppercase">
-            Time frame
-          </h1>
-        </Reveal>
-        <Reveal>
-          <p className="text-body3 mt-3 text-textGrey">
-            Facilitated multiple design sprints in the span of 5 weeks and
-            iterating on the flows to achieve the best scenarios.
-          </p>
-        </Reveal>
+            <Reveal>
+              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+                Tools
+              </h1>
+            </Reveal>
 
-        <Reveal>
-          <h1 className="text-subHeading font-IBM mt-24 uppercase">Tools</h1>
-        </Reveal>
-
-        <Reveal>
-          <div className="flex gap-24 text-textGrey mt-6">
-            <div className="flex flex-col justify-end items-center ">
-              <Image src="/svgs/figma.svg" height={40} width={40} alt="figma" />
-              <p className="text-caption pt-2">Figma</p>
-            </div>
-            <div className="flex flex-col justify-end items-center">
-              <Image
-                src="/svgs/whimsical.svg"
-                height={40}
-                width={53}
-                alt="figma"
-              />
-              <p className="text-caption pt-2">Whimsical</p>
-            </div>
-            <div className="flex flex-col justify-end items-center ">
-              <Image src="/svgs/miro.svg" height={40} width={40} alt="figma" />
-              <p className="text-caption pt-2">Miro</p>
-            </div>
-            <div className="flex flex-col justify-end items-center">
-              <Image src="/svgs/jira.svg" height={40} width={40} alt="figma" />
-              <p className="text-caption pt-2">Jira</p>
-            </div>
-            <div className="flex flex-col justify-end items-center">
-              <Image
-                src="/svgs/google.svg"
-                height={40}
-                width={40}
-                alt="figma"
-              />
-              <p className="text-caption pt-2">Workspace</p>
-            </div>
+            <Reveal>
+              <div className="flex gap-7 text-textGrey mt-6 justify-start">
+                <div className="flex flex-col justify-end items-center ">
+                  <Image
+                    src="/svgs/figma.svg"
+                    height={24}
+                    width={24}
+                    alt="figma"
+                  />
+                  <p className="text-caption pt-2">Figma</p>
+                </div>
+                <div className="flex flex-col justify-end items-center">
+                  <Image
+                    src="/svgs/whimsical.svg"
+                    height={32}
+                    width={32}
+                    alt="figma"
+                  />
+                  <p className="text-caption pt-2">Whimsical</p>
+                </div>
+                <div className="flex flex-col justify-end items-center ">
+                  <Image
+                    src="/svgs/miro.svg"
+                    height={24}
+                    width={24}
+                    alt="figma"
+                  />
+                  <p className="text-caption pt-2">Miro</p>
+                </div>
+                <div className="flex flex-col justify-end items-center">
+                  <Image
+                    src="/svgs/jira.svg"
+                    height={24}
+                    width={24}
+                    alt="figma"
+                  />
+                  <p className="text-caption pt-2">Jira</p>
+                </div>
+                <div className="flex flex-col justify-end items-center">
+                  <Image
+                    src="/svgs/google.svg"
+                    height={24}
+                    width={24}
+                    alt="figma"
+                  />
+                  <p className="text-caption pt-2">Workspace</p>
+                </div>
+              </div>
+            </Reveal>
           </div>
-        </Reveal>
+        </div>
 
         <Reveal>
-          <p className="mt-48 text-center text-supportRed text-body3">
+          <p className="mt-48  text-supportRed text-body3 text-center">
             Note: Due to non-disclosure agreement, I am limited in the amount of
             work I can present.
           </p>
@@ -200,18 +182,19 @@ const Merg = () => {
       </section>
 
       {/* Experience better */}
-      <div className="bg-bgGrey1 py-32">
-        <Reveal>
-          <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center">
-            The Challenge
-          </h1>
-        </Reveal>
-
-        <Reveal>
+      <div className="bg-bgGrey1 py-44">
+        <div>
           <section
-            className={`${DEFAULT_MARGIN} mx-auto flex justify-between items-center gap-24 mt-12`}
+            className={`max-w-5xl lg:px-8 sm:px-16 xs:w-full mx-auto xs:p-6 md:p-0`}
           >
-            <div className="w-4/12">
+            <Reveal>
+              <SectionHeading title="Diving in" description="The Challenge" />
+            </Reveal>
+          </section>
+          <section
+            className={`${DEFAULT_MARGIN} mx-auto flex md:flex-row xs:flex-col justify-between items-center gap-24 mt-3`}
+          >
+            <div className="md:w-[28%]">
               <Reveal>
                 <h1 className="font-IBM text-textBlack text-body2  uppercase">
                   How can we make advisors experience better?
@@ -225,7 +208,7 @@ const Merg = () => {
                   advisor on a daily basis.
                   <br />
                   <br /> Come up something that makes their lives easier.
-                  <br /> (Stakeholder session summary)
+                  (Stakeholder session summary)
                 </p>
               </Reveal>
             </div>
@@ -241,37 +224,37 @@ const Merg = () => {
               />
             </div>
           </section>
-        </Reveal>
+        </div>
       </div>
 
       {/* GOALS */}
 
-      <section className={`${DEFAULT_MARGIN} mx-auto py-48`}>
-        <Reveal>
-          <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center">
-            Goals
-          </h1>
-        </Reveal>
-        <Reveal>
-          <div>
-            <p className="text-textBlack text-subHeading  mt-6 font-IBM text-center mx-auto w-10/12 uppercase">
-              “Create an experience that reduces manual effort and saves advisor
-              time.”
-            </p>
-          </div>
-        </Reveal>
-      </section>
+      <div className="bg-bgDark text-textWhite">
+        <section className={`${DEFAULT_MARGIN} mx-auto py-72 `}>
+          <Reveal>
+            <SectionHeading title="Diving in" description="Goals" />
+          </Reveal>
+          <Reveal>
+            <div>
+              <p className=" text-subHeading  mt-6 font-IBM  mx-auto  uppercase">
+                “Create an experience that reduces manual effort and saves
+                advisor time.”
+              </p>
+            </div>
+          </Reveal>
+        </section>
+      </div>
 
       {/* RESEARCH */}
-      <div className="bg-bgGrey1">
-        <Reveal>
-          <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center pt-24">
-            Research
-          </h1>
-        </Reveal>
+      <div className="">
         <section className={`${DEFAULT_MARGIN} mx-auto py-24 `}>
           <Reveal>
-            <h1 className="text-subHeading font-IBM uppercase">Discoveries</h1>
+            <SectionHeading title="Figuring out" description="Research" />
+          </Reveal>
+          <Reveal>
+            <h1 className="text-subHeading font-IBM uppercase mt-4">
+              Initial Discoveries
+            </h1>
           </Reveal>
 
           <Reveal>
@@ -285,21 +268,153 @@ const Merg = () => {
           </Reveal>
 
           <Reveal>
-            <h1 className="text-subHeading font-IBM mt-48 uppercase">
+            <h1 className="text-subHeading font-IBM mt-12 uppercase">
               Key Findings
             </h1>
           </Reveal>
 
           <Reveal>
-            <div className=" border-2 border-dashed  border-textGrey flex justify-between items-center p-12 mt-3 gap-12">
-              <div className="h-[220px] w-[220px] bg-bgGrey2 flex justify-center text-center items-center text-brandPrimary">
+            <div
+              style={{
+                backgroundImage: `url("data:image/svg+xml,%3csvg width='100%25' height='100%25' xmlns='http://www.w3.org/2000/svg'%3e%3crect width='100%25' height='100%25' fill='none' stroke='%23A6A6A6FF' stroke-width='2' stroke-dasharray='6%2c 14' stroke-dashoffset='0' stroke-linecap='square'/%3e%3c/svg%3e")`,
+              }}
+              className=" flex md:flex-row justify-between items-center p-12 mt-3 gap-12 xs:flex-col xs:gap-y-6 "
+            >
+              <div className="h-[220px] md:w-[220px] xs:w-full px-4 bg-bgGrey2 flex justify-center  items-center text-brandPrimary">
                 Inefficient use of advisor’s time.
               </div>
-              <div className="h-[220px] w-[220px] bg-bgGrey2 flex justify-center text-center items-center text-brandPrimary">
+              <div className="h-[220px] md:w-[220px] xs:w-full px-4 bg-bgGrey2 flex justify-center  items-center text-brandPrimary">
                 Repetitive unnecessary actions leading to frustrations.
               </div>
-              <div className="h-[220px] w-[220px] bg-bgGrey2 flex justify-center text-center items-center text-brandPrimary">
+              <div className="h-[220px] md:w-[220px] xs:w-full px-4 bg-bgGrey2 flex justify-center  items-center text-brandPrimary">
                 Difficulty in managing multiple meetings, agendas and content.
+              </div>
+            </div>
+          </Reveal>
+        </section>
+      </div>
+
+      {/* FIGURING OUT */}
+      <div className="bg-bgLight">
+        <section className={`${DEFAULT_MARGIN} mx-auto py-24`}>
+          <Reveal>
+            <SectionHeading title="Figuring out" description="Brainstorming" />
+          </Reveal>
+
+          <Reveal>
+            <div className="flex md:flex-row xs:flex-col-reverse gap-12 justify-between mt-12">
+              <div className="md:w-7/12">
+                <Image
+                  src="/images/mergInitial.png"
+                  width={0}
+                  height={0}
+                  sizes="100"
+                  style={{ width: "100%", height: "auto" }}
+                  alt="merg1"
+                />
+              </div>
+              <div className="md:w-5/12">
+                <h2 className="text-subHeading font-IBM uppercase">
+                  Initial Concept
+                </h2>
+                <p className="text-body3 text-textGrey mt-6 ">
+                  We started with creating a foundation to start with.
+                </p>
+                <p className="text-body3 text-textGrey mt-6">
+                  Based on the foundation, We began to iterate the initial
+                  concept to figure out the possibilities.
+                </p>
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <div className="flex md:flex-row xs:flex-col gap-12 justify-between mt-24">
+              <div className="md:w-5/12">
+                <h2 className="text-subHeading font-IBM uppercase">Flow-1</h2>
+                <p className="text-body3 text-textGrey mt-6 ">
+                  Steps included in flow 1: <br />
+                  <br />
+                  1. User click “Schedule Meeting” button.
+                  <br />
+                  2. User selects a template.
+                  <br />
+                  3. User Clicks “Create Meeting” and schedule a meeting.
+                  <br />
+                  4. User clicks “View Agenda” to design his/her meeting.
+                </p>
+              </div>
+              <div className="md:w-7/12">
+                <Image
+                  src="/images/merg1.png"
+                  width={0}
+                  height={0}
+                  sizes="100"
+                  style={{ width: "100%", height: "auto" }}
+                  alt="merg1"
+                />
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <div className="flex md:flex-row xs:flex-col-reverse gap-12 justify-between mt-24">
+              <div className="md:w-7/12">
+                <Image
+                  src="/images/merg2.png"
+                  width={0}
+                  height={0}
+                  sizes="100"
+                  style={{ width: "100%", height: "auto" }}
+                  alt="merg1"
+                />
+              </div>
+              <div className="md:w-5/12">
+                <h2 className="text-subHeading font-IBM uppercase">Flow-2</h2>
+                <p className="text-body3 mt-6 text-textGrey">
+                  Steps included in flow 2:
+                  <br />
+                  <br />
+                  1. User click “Schedule Meeting” button.
+                  <br />
+                  2. User selects a template.
+                  <br />
+                  3. User Clicks “Preview Meeting” and make any final changes.
+                  <br />
+                  4. User clicks “Create Meeting” to Schedule.
+                  <br />
+                  5. User Clicks “View Agenda” to design his/her meeting.
+                </p>
+              </div>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <div className="flex md:flex-row xs:flex-col gap-12 justify-between mt-24">
+              <div className="md:w-5/12">
+                <h2 className="text-subHeading font-IBM uppercase">Flow-3</h2>
+                <p className="text-body3 mt-6 text-textGrey">
+                  Steps included in flow 2:
+                  <br />
+                  <br />
+                  1. User click “Schedule Meeting” button. <br />
+                  2. User selects a template.
+                  <br />
+                  3. User clicks “Create Meeting” and schedule a meeting.
+                  <br />
+                  4. User can click “Preview Meeting” or “Create Meeting”
+                  directly make any final changes.
+                </p>
+              </div>
+              <div className="md:w-7/12">
+                <Image
+                  src="/images/merg3.png"
+                  width={0}
+                  height={0}
+                  sizes="100"
+                  style={{ width: "100%", height: "auto" }}
+                  alt="merg1"
+                />
               </div>
             </div>
           </Reveal>
@@ -309,10 +424,10 @@ const Merg = () => {
       {/* USER TESTING */}
       <div className="bg-bgLight">
         <Reveal>
-          <section className={`${DEFAULT_MARGIN} mx-auto`}>
-            <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center pt-24">
-              User Testing
-            </h1>
+          <section className={`${DEFAULT_MARGIN} mx-auto mb-24`}>
+            <Reveal>
+              <SectionHeading title="Figuring out" description="User Testing" />
+            </Reveal>
 
             <p className="text-body3 text-textGrey mt-12">
               We tested the above flows with our initial test users via
@@ -340,146 +455,13 @@ const Merg = () => {
         </Reveal>
       </div>
 
-      {/* FIGURING OUT */}
-      <div className="bg-bgLight">
-        <section className={`${DEFAULT_MARGIN} mx-auto py-24`}>
-          <Reveal>
-            <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center pt-24">
-              Figuring out
-            </h1>
-          </Reveal>
-
-          <Reveal>
-            <div className="flex gap-12 justify-between mt-24">
-              <div className="w-7/12">
-                <Image
-                  src="/images/mergInitial.png"
-                  width={0}
-                  height={0}
-                  sizes="100"
-                  style={{ width: "100%", height: "auto" }}
-                  alt="merg1"
-                />
-              </div>
-              <div className="w-5/12">
-                <h2 className="text-subHeading font-IBM uppercase">
-                  Initial Concept
-                </h2>
-                <p className="text-body3 text-textGrey mt-6 ">
-                  We started with creating a foundation to start with.
-                </p>
-                <p className="text-body3 text-textGrey mt-6">
-                  Based on the foundation, We began to iterate the initial
-                  concept to figure out the possibilities.
-                </p>
-              </div>
-            </div>
-          </Reveal>
-
-          <Reveal>
-            <div className="flex gap-12 justify-between mt-24">
-              <div className="w-5/12">
-                <h2 className="text-subHeading font-IBM uppercase">Flow-1</h2>
-                <p className="text-body3 text-textGrey mt-6 ">
-                  Steps included in flow 1: <br />
-                  <br />
-                  1. User click “Schedule Meeting” button.
-                  <br />
-                  2. User selects a template.
-                  <br />
-                  3. User Clicks “Create Meeting” and schedule a meeting.
-                  <br />
-                  4. User clicks “View Agenda” to design his/her meeting.
-                </p>
-              </div>
-              <div className="w-7/12">
-                <Image
-                  src="/images/merg1.png"
-                  width={0}
-                  height={0}
-                  sizes="100"
-                  style={{ width: "100%", height: "auto" }}
-                  alt="merg1"
-                />
-              </div>
-            </div>
-          </Reveal>
-
-          <Reveal>
-            <div className="flex gap-12 justify-between mt-24">
-              <div className="w-7/12">
-                <Image
-                  src="/images/merg2.png"
-                  width={0}
-                  height={0}
-                  sizes="100"
-                  style={{ width: "100%", height: "auto" }}
-                  alt="merg1"
-                />
-              </div>
-              <div className="w-5/12">
-                <h2 className="text-subHeading font-IBM uppercase">Flow-2</h2>
-                <p className="text-body3 mt-6 text-textGrey">
-                  Steps included in flow 2:
-                  <br />
-                  <br />
-                  1. User click “Schedule Meeting” button.
-                  <br />
-                  2. User selects a template.
-                  <br />
-                  3. User Clicks “Preview Meeting” and make any final changes.
-                  <br />
-                  4. User clicks “Create Meeting” to Schedule.
-                  <br />
-                  5. User Clicks “View Agenda” to design his/her meeting.
-                </p>
-              </div>
-            </div>
-          </Reveal>
-
-          <Reveal>
-            <div className="flex gap-12 justify-between mt-24">
-              <div className="w-5/12">
-                <h2 className="text-subHeading font-IBM uppercase">Flow-3</h2>
-                <p className="text-body3 mt-6 text-textGrey">
-                  Steps included in flow 2:
-                  <br />
-                  <br />
-                  1. User click “Schedule Meeting” button. <br />
-                  2. User selects a template.
-                  <br />
-                  3. User clicks “Create Meeting” and schedule a meeting.
-                  <br />
-                  4. User can click “Preview Meeting” or “Create Meeting”
-                  directly make any final changes.
-                </p>
-              </div>
-              <div className="w-7/12">
-                <Image
-                  src="/images/merg3.png"
-                  width={0}
-                  height={0}
-                  sizes="100"
-                  style={{ width: "100%", height: "auto" }}
-                  alt="merg1"
-                />
-              </div>
-            </div>
-          </Reveal>
-        </section>
-      </div>
-
       {/* TEMPLATES FLOW */}
-      <div className="bg-bgGrey1">
+      <div className="bg-bgDark text-textWhite">
         <Reveal>
           <section className={`${DEFAULT_MARGIN} mx-auto py-24`}>
-            <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center">
-              Templates Flow
-            </h1>
-
-            <p className="text-body3 text-textGrey mt-6 text-center">
-              Below is an overview map for templates scenario.
-            </p>
+            <Reveal>
+              <SectionHeading title="Figuring out" description="IA" />
+            </Reveal>
 
             <div className="mx-auto mt-12">
               <Image
@@ -499,82 +481,37 @@ const Merg = () => {
       <div className="bg-bgLight">
         <section className={`${DEFAULT_MARGIN} mx-auto py-24`}>
           <Reveal>
-            <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center">
-              The Solution
-            </h1>
+            <SectionHeading
+              title="Solution"
+              description="Templates Experience"
+            />
           </Reveal>
 
-          <Reveal>
-            <p className="text-body3 text-textGrey text-center mt-6">
-              Templates allows the advisors to save huge amount of time in doing
-              repetitive tasks such as scheduling weekly meetings and agendas
-              and also managing the content.
-            </p>
-          </Reveal>
-
-          <Reveal>
-            <div className="flex justify-between items-center gap-6 mt-6">
-              <div>
-                <h1 className="text-subHeading font-IBM  uppercase">
-                  Achievements
-                </h1>
-
-                <ol className="mt-3 list-decimal ml-8 text-textGrey">
-                  <li className="text-body3">
-                    Achieved a time efficient experience.
-                  </li>
-                  <li className="text-body3">
-                    Vastly reduced the amount of Repetitive actions.
-                  </li>
-                  <li className="text-body3">
-                    Simplified the management of meetings and agenda items.
-                  </li>
-                </ol>
-              </div>
-              <div className="w-7/12 ">
-                <div
-                  style={{
-                    background:
-                      "lightgray 0px -0.946px / 100% 100.332% no-repeat",
-                  }}
-                  className=" border-[16px] border-collapse rounded-[16px] border-['black']"
-                >
-                  <Image
-                    width={0}
-                    height={0}
-                    sizes="100"
-                    style={{ width: "100%", height: "auto" }}
-                    alt="mergTemplateFlow"
-                    src="/images/mergDashboard2.png"
-                  />
-                </div>
-              </div>
-            </div>
-          </Reveal>
+          <Image
+            width={0}
+            height={0}
+            sizes="100"
+            style={{ width: "100%", height: "auto" }}
+            alt="mergTemplateFlow"
+            src="/images/templateExperience.png"
+          />
         </section>
       </div>
 
       {/* DESGIN HANDOFF */}
-      <div className="bg-bgGrey1">
-        <section className={`${DEFAULT_MARGIN} mx-auto py-48`}>
+      <div className="">
+        <section className={`${DEFAULT_MARGIN} mx-auto py-56`}>
           <Reveal>
-            <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center">
-              Design handoff
-            </h1>
+            <SectionHeading title="Handoff" description="Working with Devs" />
           </Reveal>
-
           <Reveal>
-            <p className="text-body3 text-textGrey mt-6 text-center">
+            <p className="text-body3 text-textGrey mt-6 ">
               To keep design and development aligned, I worked closely with
               testing team to validate the design quality and we keep weekly
-              demo meetings with product team for feedback.
-            </p>
-          </Reveal>
-          <Reveal>
-            <p className="text-body3  text-textGrey  mt-6 text-center">
-              In order to maintain consistency, We maintained a design system
-              for the product which we update regularly whenever there was any
-              feedback or any new requirement was proposed.
+              demo meetings with product team for feedback. In order to maintain
+              consistency, We maintained a design system for the product which
+              we update regularly whenever there was any feedback or any new
+              requirement was proposed.
             </p>
           </Reveal>
 
@@ -589,12 +526,6 @@ const Merg = () => {
                 src="/images/mergLive.png"
               />
             </div>
-          </Reveal>
-
-          <Reveal>
-            <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center mt-24">
-              Thank you! Any questions?
-            </h1>
           </Reveal>
         </section>
       </div>

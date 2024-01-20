@@ -1,8 +1,10 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+@import url("./styles/infinityAnimation.css");
 @import url("./styles/planetAnimation.css");
 @import url("./styles/carousel.css");
+/* @import url("./styles/customPointer.css"); */
 
 @layer base {
   @font-face {
@@ -132,129 +134,53 @@
   }
 
   @font-face {
-    font-family: "Roboto Mono";
+    font-family: "Rajdhani";
     src:
-      url("../public/fonts/RobotoMono-Light.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-Light.woff") format("woff");
-    font-weight: 300;
-    font-style: normal;
-  }
-
-  @font-face {
-    font-family: "Roboto Mono";
-    src:
-      url("../public/fonts/RobotoMono-BoldItalic.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-BoldItalic.woff") format("woff");
-    font-weight: bold;
-    font-style: italic;
-  }
-
-  @font-face {
-    font-family: "Roboto Mono";
-    src:
-      url("../public/fonts/RobotoMono-ExtraLightItalic.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-ExtraLightItalic.woff") format("woff");
-    font-weight: 200;
-    font-style: italic;
-  }
-
-  @font-face {
-    font-family: "Roboto Mono";
-    src:
-      url("../public/fonts/RobotoMono-Bold.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-Bold.woff") format("woff");
+      url("../public/fonts/Rajdhani-Bold.woff2") format("woff2"),
+      url("../public/fonts/Rajdhani-Bold.woff") format("woff");
     font-weight: bold;
     font-style: normal;
+    font-display: swap;
   }
 
   @font-face {
-    font-family: "Roboto Mono";
+    font-family: "Rajdhani";
     src:
-      url("../public/fonts/RobotoMono-LightItalic.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-LightItalic.woff") format("woff");
+      url("../public/fonts/Rajdhani-Medium.woff2") format("woff2"),
+      url("../public/fonts/Rajdhani-Medium.woff") format("woff");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Rajdhani";
+    src:
+      url("../public/fonts/Rajdhani-Regular.woff2") format("woff2"),
+      url("../public/fonts/Rajdhani-Regular.woff") format("woff");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "Rajdhani";
+    src:
+      url("../public/fonts/Rajdhani-Light.woff2") format("woff2"),
+      url("../public/fonts/Rajdhani-Light.woff") format("woff");
     font-weight: 300;
-    font-style: italic;
-  }
-
-  @font-face {
-    font-family: "Roboto Mono";
-    src:
-      url("../public/fonts/RobotoMono-Italic.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-Italic.woff") format("woff");
-    font-weight: normal;
-    font-style: italic;
-  }
-
-  @font-face {
-    font-family: "Roboto Mono";
-    src:
-      url("../public/fonts/RobotoMono-ExtraLight.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-ExtraLight.woff") format("woff");
-    font-weight: 200;
     font-style: normal;
+    font-display: swap;
   }
 
   @font-face {
-    font-family: "Roboto Mono";
+    font-family: "Rajdhani";
     src:
-      url("../public/fonts/RobotoMono-MediumItalic.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-MediumItalic.woff") format("woff");
-    font-weight: 500;
-    font-style: italic;
-  }
-
-  @font-face {
-    font-family: "Roboto Mono";
-    src:
-      url("../public/fonts/RobotoMono-SemiBold.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-SemiBold.woff") format("woff");
+      url("../public/fonts/Rajdhani-SemiBold.woff2") format("woff2"),
+      url("../public/fonts/Rajdhani-SemiBold.woff") format("woff");
     font-weight: 600;
     font-style: normal;
-  }
-
-  @font-face {
-    font-family: "Roboto Mono";
-    src:
-      url("../public/fonts/RobotoMono-ThinItalic.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-ThinItalic.woff") format("woff");
-    font-weight: 100;
-    font-style: italic;
-  }
-
-  @font-face {
-    font-family: "Roboto Mono";
-    src:
-      url("../public/fonts/RobotoMono-Medium.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-Medium.woff") format("woff");
-    font-weight: 500;
-    font-style: normal;
-  }
-
-  @font-face {
-    font-family: "Roboto Mono";
-    src:
-      url("../public/fonts/RobotoMono-Thin.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-Thin.woff") format("woff");
-    font-weight: 100;
-    font-style: normal;
-  }
-
-  @font-face {
-    font-family: "Roboto Mono";
-    src:
-      url("../public/fonts/RobotoMono-Regular.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-Regular.woff") format("woff");
-    font-weight: normal;
-    font-style: normal;
-  }
-
-  @font-face {
-    font-family: "Roboto Mono";
-    src:
-      url("../public/fonts/RobotoMono-SemiBoldItalic.woff2") format("woff2"),
-      url("../public/fonts/RobotoMono-SemiBoldItalic.woff") format("woff");
-    font-weight: 600;
-    font-style: italic;
+    font-display: swap;
   }
 }
 
@@ -277,4 +203,52 @@
   -moz-osx-font-smoothing: grayscale;
   text-rendering: optimizeLegibility;
   text-shadow: rgba(0, 0, 0, 0.01) 0 0 1px;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.8);
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 52px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.featureContainer:hover img {
+  transform: scale(1.2) !important;
+}
+
+.featureContainer {
+  transition: 0.5s ease-in-out;
+}
+
+.featureArrow {
+  transition: 0.5s ease-in-out;
+}
+
+.featureContainer:hover .featureArrow {
+  stroke: white;
+}
+
+.hoverContainer {
+  overflow: hidden;
+}
+
+.hoverContainer img {
+  transition: 0.7s ease;
+}
+.hoverContainer:hover img {
+  transform: scale(1.05);
 }

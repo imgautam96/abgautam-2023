@@ -1,5 +1,6 @@
 import { DEFAULT_MARGIN } from "@/app/styles/constants";
 import { Reveal } from "@/components/Animations";
+import SectionHeading from "@/components/SectionHeading";
 import Image from "next/image";
 import React from "react";
 
@@ -7,7 +8,7 @@ const Worksheets = () => {
   return (
     <>
       {/* HERO SECTION */}
-      <div className="pt-20"></div>
+      <div className="pt-16"></div>
       <div
         // style={{
         //   backgroundImage: 'url("/images/mergBG.png")',
@@ -16,28 +17,22 @@ const Worksheets = () => {
         //   backgroundPosition: "left",
         //   backgroundColor: "",
         // }}
-        className="bg-caseStudiesWorsksheetsDefault"
+        className="bg-bgDark"
       >
         <section
-          className={`${DEFAULT_MARGIN} mx-auto flex py-64 justify-between items-center text-textWhite `}
+          className={`${DEFAULT_MARGIN} mx-auto flex md:flex-row xs:flex-col md:py-64 xs:py-32 justify-between items-center text-textWhite `}
         >
-          <div className="w-[24%] ">
+          <div className="md:w-6/12">
             <Reveal>
-              <h1 className="text-headingLarge font-extralight font-IBM uppercase">
-                Worksheets
-              </h1>
-            </Reveal>
-            <div className="border border-1 mt-6 "></div>
-            <Reveal>
-              <p
-                style={{ opacity: 0.4 }}
-                className="text-subHeading uppercase font-IBM mt-6 text-textWhite"
-              >
-                UI/UX (2020)
-              </p>
+              <SectionHeading
+                title="Worksheets"
+                titleColor="text-textGrey"
+                description="An E-Learning platform 
+                for school students"
+              />
             </Reveal>
           </div>
-          <div className="w-6/12 relative left-12">
+          <div className="md:w-6/12 relative md:left-12 md:block xs:hidden">
             <Image
               src="/images/featured2.png"
               width={0}
@@ -50,186 +45,167 @@ const Worksheets = () => {
         </section>
       </div>
 
-      {/* BRIEF */}
-      <Reveal>
-        <div className="bg-bgGrey1 py-40">
-          <section className={`${DEFAULT_MARGIN} mx-auto `}>
-            <Reveal>
-              <h1 className="text-brandPrimary text-headingMedium font-IBM text-center">
-                PROJECT BRIEF
-              </h1>
-            </Reveal>
-            <Reveal>
-              <p className="text-body3 text-textGrey text-center  mx-auto mt-6">
-                Worksheets is an Edutech based startup project by one of the
-                largest book publishers of India, S.Chand Group of Publications.
-                This will be the first of its kind platform which will give
-                students access to the school syllabus in form of worksheets to
-                give an E-learning experience.
-              </p>
-            </Reveal>
-          </section>
-        </div>
-      </Reveal>
+      {/* SUMMARY */}
+      <section className={`${DEFAULT_MARGIN} mx-auto pt-32 pb-36  `}>
+        <Reveal>
+          <SectionHeading title="Summary" description="What is Worksheets?" />
+        </Reveal>
 
-      {/* MY ROLE */}
-      <Reveal>
-        <section className={`${DEFAULT_MARGIN} mx-auto pt-16 pb-56  `}>
-          <Reveal>
-            <h1 className="text-brandPrimary text-headingMedium font-IBM text-center mt-16 mb-24">
-              MY CONTRIBUTIONS
-            </h1>
-          </Reveal>
-          <Reveal>
-            <h1 className="text-subHeading text-textBlack font-IBM uppercase">
-              My Role
-            </h1>
-          </Reveal>
-
-          <Reveal>
-            <p className="text-body3 text-textGrey mt-3">
-              As a UI/UX Designer, I designed and managed the UX of worksheets
-              and performed ideations, discoveries and interaction design
-              through my journey.
-            </p>
-          </Reveal>
-
-          <div className="flex gap-6 mt-6">
-            <div className="px-4 py-2 border border-brandSecondary2">
+        <div className="md:flex md:flex-row justify-between xs:flex-col">
+          <div className="md:w-[60%] flex flex-col justify-between">
+            <div>
               <Reveal>
-                <p className="text-body3 text-brandPrimary">UX </p>
+                <h1 className="text-subHeading font-IBM  uppercase">Intro</h1>
               </Reveal>
-            </div>
-            <div className="px-4 py-2 border border-brandSecondary2">
               <Reveal>
-                <p className="text-body3 text-brandPrimary">IA</p>
-              </Reveal>
-            </div>
-
-            <div className="px-4 py-2 border border-brandSecondary2">
-              <Reveal>
-                <p className="text-body3 text-brandPrimary">Prototyping</p>
-              </Reveal>
-            </div>
-            <div className="px-4 py-2 border border-brandSecondary2">
-              <Reveal>
-                <p className="text-body3 text-brandPrimary">Illustrations</p>
-              </Reveal>
-            </div>
-            <div className="px-4 py-2 border border-brandSecondary2">
-              <Reveal>
-                <p className="text-body3 text-brandPrimary">
-                  Responsive Design
+                <p className="text-body3 mt-3 text-textGrey">
+                  Worksheets is an Edutech based startup project by one of the
+                  largest book publishers of India, S.Chand Group of
+                  Publications. This will be the first of its kind platform
+                  which will give students access to the school syllabus in form
+                  of worksheets to give an E-learning experience.
                 </p>
               </Reveal>
             </div>
-          </div>
-          <Reveal>
-            <h1 className="text-subHeading font-IBM mt-24 uppercase">
-              Responsibilities & Duration
-            </h1>
-          </Reveal>
-          <Reveal>
-            <p className="text-body3 text-textGrey mt-3">
-              Conduct Research, competitive analysis, deliver user flows,
-              wireframes and final designs.
-            </p>
-          </Reveal>
 
-          <Reveal>
-            <h1 className="text-subHeading font-IBM mt-24 uppercase">Tools</h1>
-          </Reveal>
-
-          <div className="flex gap-24 text-textGrey relative top-[-1rem]">
-            <div className="h-[100px] flex flex-col justify-end items-center ">
-              <Image
-                src="/svgs/adobexd.svg"
-                height={40}
-                width={40}
-                alt="figma"
-              />
-              <Reveal>
-                <p className="text-caption pt-2">XD</p>
-              </Reveal>
-            </div>
-
-            <div className="h-[100px] flex flex-col justify-end items-center ">
-              <Image
-                src="/svgs/illustrator.svg"
-                height={40}
-                width={40}
-                alt="figma"
-              />
-              <Reveal>
-                <p className="text-caption pt-2">Illustrator</p>
-              </Reveal>
-            </div>
-            <div className="h-[100px] flex flex-col justify-end items-center">
-              <Image
-                src="/svgs/photoshop.svg"
-                height={40}
-                width={40}
-                alt="figma"
-              />
-              <Reveal>
-                <p className="text-caption pt-2">Photoshop</p>
-              </Reveal>
-            </div>
-            <div className="h-[100px]  flex flex-col justify-end items-center">
-              <Image
-                src="/svgs/google.svg"
-                height={40}
-                width={40}
-                alt="figma"
-              />
-              <Reveal>
-                <p className="text-caption pt-2">Workspace</p>
-              </Reveal>
+            <div
+              className="md:py-0 xs:py-6"
+              style={{ overflow: "hidden", borderRadius: "4px" }}
+            >
+              <video autoPlay style={{ transform: "scale(1.01)" }} loop>
+                <source src="/videos/intro.webm" type="video/webm" />
+              </video>
             </div>
           </div>
-        </section>
-      </Reveal>
+          <div className="md:w-[36%]">
+            <Reveal>
+              <h1 className="text-subHeading font-IBM  uppercase">My Role</h1>
+            </Reveal>
+
+            <Reveal>
+              <p className="text-captionSmall text-brandPrimary mt-4">
+                UI/UX | Responsive design | IA | Illustrations | Prototyping
+              </p>
+            </Reveal>
+            <Reveal>
+              <p className="text-body3 mt-2 text-textGrey">
+                In span of 3 months, I conducted research, Competitive analysis,
+                user flows, wireframes and delivered the final designs.
+              </p>
+            </Reveal>
+
+            <Reveal>
+              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+                Time frame
+              </h1>
+            </Reveal>
+            <Reveal>
+              <p className="text-body3 mt-3 text-textGrey">
+                Within a span of 2-3 Weeks, We conducted market analysis,
+                reworked on the architechure, enhanced the UI, prototyped the
+                final designs and added dark mode.
+              </p>
+            </Reveal>
+
+            <Reveal>
+              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+                Tools
+              </h1>
+            </Reveal>
+
+            <Reveal>
+              <div className="flex gap-7 text-textGrey mt-6 justify-start">
+                <div className="flex flex-col justify-end items-center ">
+                  <Image
+                    src="/svgs/adobexd.svg"
+                    height={24}
+                    width={24}
+                    alt="figma"
+                  />
+                  <p className="text-caption pt-2">Adobe XD</p>
+                </div>
+                <div className="flex flex-col justify-end items-center">
+                  <Image
+                    src="/svgs/illustrator.svg"
+                    height={24}
+                    width={24}
+                    alt="figma"
+                  />
+                  <p className="text-caption pt-2">Illustrator</p>
+                </div>
+
+                <div className="flex flex-col justify-end items-center">
+                  <Image
+                    src="/svgs/photoshop.svg"
+                    height={24}
+                    width={24}
+                    alt="figma"
+                  />
+                  <p className="text-caption pt-2">Photoshop</p>
+                </div>
+                <div className="flex flex-col justify-end items-center">
+                  <Image
+                    src="/svgs/google.svg"
+                    height={24}
+                    width={24}
+                    alt="figma"
+                  />
+                  <p className="text-caption pt-2">Workspace</p>
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </div>
+
+        <Reveal>
+          <p className="mt-48  text-supportRed text-body3 text-center">
+            Note: Due to non-disclosure agreement, I am limited in the amount of
+            work I can present.
+          </p>
+        </Reveal>
+      </section>
 
       {/* Experience better */}
       <Reveal>
         <div className="bg-bgGrey1 py-32">
-          <Reveal>
-            <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center">
-              The Challenge
-            </h1>
-          </Reveal>
           <section className={`${DEFAULT_MARGIN} mx-auto   mt-12`}>
             <Reveal>
-              <h1 className="text-subHeading font-IBM mt-3 uppercase">
-                SMall team
-              </h1>
+              <SectionHeading title="Diving in" description="The Challenge" />
             </Reveal>
+
             <Reveal>
-              <p className="text-body3 text-textGrey mt-3">
-                As there were only 4 people in the team, we had limited
-                resources for documentation, content, testing. I had to wear
-                multiple hats for this one.
-              </p>
-            </Reveal>
-            <Reveal>
-              <h1 className="text-subHeading font-IBM mt-16 uppercase">
+              <h1 className="text-subHeading font-IBM mt-12 uppercase">
                 Architecture
               </h1>
             </Reveal>
             <Reveal>
-              <p className="text-body3 text-textGrey mt-3">
+              <p className="text-body3 text-textGrey mt-2">
                 Since the application will be used primarily by students, their
                 parents and teachers. We had to make sure that the system is
                 designed to be simple and very intuitive.
               </p>
             </Reveal>
+
             <Reveal>
-              <h1 className="text-subHeading font-IBM mt-16 uppercase">
+              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+                SMall team
+              </h1>
+            </Reveal>
+            <Reveal>
+              <p className="text-body3 text-textGrey mt-2">
+                As there were only 4 people in the team, we had limited
+                resources for documentation, content, testing. I had to wear
+                multiple hats for this one.
+              </p>
+            </Reveal>
+
+            <Reveal>
+              <h1 className="text-subHeading font-IBM mt-12 uppercase">
                 Managing with less content
               </h1>
             </Reveal>
             <Reveal>
-              <p className="text-body3 text-textGrey mt-3">
+              <p className="text-body3 text-textGrey mt-2">
                 As we did not have any content writer in the team, I had to
                 manage the content writing part as well and design the sections
                 accordingly without compromising the value of the product to the
@@ -242,38 +218,35 @@ const Worksheets = () => {
 
       {/* GOALS */}
 
-      <Reveal>
-        <section className={`${DEFAULT_MARGIN} mx-auto py-48`}>
+      <div className="bg-bgDark text-textWhite">
+        <section className={`${DEFAULT_MARGIN} mx-auto py-72 `}>
           <Reveal>
-            <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center">
-              Understanding the Goals
-            </h1>
+            <SectionHeading title="Diving in" description="Goals" />
           </Reveal>
-          <div>
-            <Reveal>
-              <p className="text-body3 text-textGrey mt-6 text-center">
-                Through multiple round of stakeholder meetings and discussions,
-                We learned that the main objective of worksheets is to provide
-                students, parents and teachers a platform to communicate,
-                analyze, learn and evaluate students progress via daily sheets (
-                worksheets ) online and offline.
+          <Reveal>
+            <div>
+              <p className=" text-subHeading  mt-6 font-IBM  mx-auto  uppercase">
+                “to provide students, parents and teachers a platform to
+                communicate, analyze, learn and evaluate students progress via
+                daily sheets ( worksheets ) online and offline.”
               </p>
-            </Reveal>
-          </div>
+            </div>
+          </Reveal>
         </section>
-      </Reveal>
-
+      </div>
       {/* COMPETITOR */}
       <Reveal>
         <div className="bg-bgGrey1">
-          <section className={`${DEFAULT_MARGIN} mx-auto pb-36 `}>
+          <section className={`${DEFAULT_MARGIN} mx-auto py-36 `}>
             <Reveal>
-              <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center pt-36">
-                Competitor analysis
-              </h1>
+              <SectionHeading
+                title="Diving in"
+                description="Competitor analysis"
+              />
             </Reveal>
+
             <Reveal>
-              <p className="text-body3 mt-6 text-textGrey text-center">
+              <p className="text-body3 mt-6 text-textGrey ">
                 After conducting the market research, We learned about few close
                 competitors to worksheets and gained the following insights.
                 (Due to confidentiality i cannot include competitors name)
@@ -295,12 +268,10 @@ const Worksheets = () => {
 
       {/* PERSONAS */}
       <Reveal>
-        <div className="bg-bgLight">
+        <div className="bg-bgDark py-32 text-textWhite">
           <section className={`${DEFAULT_MARGIN} mx-auto`}>
             <Reveal>
-              <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center pt-24">
-                Personas
-              </h1>
+              <SectionHeading title="Diving in" description="User Personas" />
             </Reveal>
 
             <div className="mx-auto mt-12">
@@ -322,9 +293,10 @@ const Worksheets = () => {
         <div className="bg-bgLight">
           <section className={`${DEFAULT_MARGIN} mx-auto py-24`}>
             <Reveal>
-              <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center pt-24">
-                Figuring out
-              </h1>
+              <SectionHeading
+                title="Figuring out"
+                description="Brainstorming"
+              />
             </Reveal>
 
             <Reveal>
@@ -361,9 +333,7 @@ const Worksheets = () => {
                     src="/images/worksheetFig1.png"
                   />
                   <Reveal>
-                    <p className="text-captionSmall text-center mt-1">
-                      Iteration 1
-                    </p>
+                    <p className="text-captionSmall  mt-1">Iteration 1</p>
                   </Reveal>
                 </div>
                 <div>
@@ -376,9 +346,7 @@ const Worksheets = () => {
                     src="/images/worksheetFig2.png"
                   />
                   <Reveal>
-                    <p className="text-captionSmall text-center mt-1">
-                      Iteration 2
-                    </p>
+                    <p className="text-captionSmall  mt-1">Iteration 2</p>
                   </Reveal>
                 </div>
                 <div>
@@ -391,9 +359,7 @@ const Worksheets = () => {
                     src="/images/worksheetFig3.png"
                   />
                   <Reveal>
-                    <p className="text-captionSmall text-center mt-1">
-                      Iteration 3
-                    </p>
+                    <p className="text-captionSmall  mt-1">Iteration 3</p>
                   </Reveal>
                 </div>
                 <div>
@@ -406,9 +372,7 @@ const Worksheets = () => {
                     src="/images/worksheetFig4.png"
                   />
                   <Reveal>
-                    <p className="text-captionSmall text-center mt-1">
-                      Iteration 4
-                    </p>
+                    <p className="text-captionSmall  mt-1">Iteration 4</p>
                   </Reveal>
                 </div>
               </div>
@@ -439,7 +403,7 @@ const Worksheets = () => {
                     src="/images/worksheetFig5.png"
                   />
                   <Reveal>
-                    <p className="text-captionSmall text-center mt-1">
+                    <p className="text-captionSmall  mt-1">
                       Teachers Dashboard
                     </p>
                   </Reveal>
@@ -454,9 +418,7 @@ const Worksheets = () => {
                     src="/images/worksheetFig6.png"
                   />
                   <Reveal>
-                    <p className="text-captionSmall text-center mt-1">
-                      Cart ideas
-                    </p>
+                    <p className="text-captionSmall  mt-1">Cart ideas</p>
                   </Reveal>
                 </div>
                 <div>
@@ -469,37 +431,9 @@ const Worksheets = () => {
                     src="/images/worksheetFig7.png"
                   />
                   <Reveal>
-                    <p className="text-captionSmall text-center mt-1">
-                      Old flow
-                    </p>
+                    <p className="text-captionSmall  mt-1">Old flow</p>
                   </Reveal>
                 </div>
-              </div>
-            </Reveal>
-          </section>
-        </div>
-      </Reveal>
-
-      {/* USER FLOW */}
-      <Reveal>
-        <div className="bg-bgGrey1">
-          <section className={`${DEFAULT_MARGIN} mx-auto py-24`}>
-            <Reveal>
-              <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center">
-                User Flow
-              </h1>
-            </Reveal>
-
-            <Reveal>
-              <div className="mx-auto mt-12">
-                <Image
-                  width={0}
-                  height={0}
-                  sizes="100"
-                  style={{ width: "100%", height: "auto" }}
-                  alt="mergTemplateFlow"
-                  src="/images/worksheetFlow.png"
-                />
               </div>
             </Reveal>
           </section>
@@ -511,9 +445,10 @@ const Worksheets = () => {
         <div className="bg-bgLight">
           <section className={`${DEFAULT_MARGIN} mx-auto py-24`}>
             <Reveal>
-              <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center">
-                WORKING WITH UI
-              </h1>
+              <SectionHeading
+                title="Figuring out"
+                description="Working with UI"
+              />
             </Reveal>
 
             <Reveal>
@@ -537,7 +472,7 @@ const Worksheets = () => {
                   src="/images/worksheetUI1.png"
                 />
                 <Reveal>
-                  <p className="text-captionSmall text-center mt-1">
+                  <p className="text-captionSmall  mt-2 text-center">
                     Iteration 1
                   </p>
                 </Reveal>
@@ -552,7 +487,7 @@ const Worksheets = () => {
                   src="/images/worksheetUI2.png"
                 />
                 <Reveal>
-                  <p className="text-captionSmall text-center mt-1">
+                  <p className="text-captionSmall  mt-2 text-center">
                     Iteration 2
                   </p>
                 </Reveal>
@@ -567,7 +502,7 @@ const Worksheets = () => {
                   src="/images/worksheetUI3.png"
                 />
                 <Reveal>
-                  <p className="text-captionSmall text-center mt-1">
+                  <p className="text-captionSmall  mt-2 text-center">
                     Iteration 3
                   </p>
                 </Reveal>
@@ -582,7 +517,7 @@ const Worksheets = () => {
                   src="/images/worksheetUI4.png"
                 />
                 <Reveal>
-                  <p className="text-captionSmall text-center mt-1">
+                  <p className="text-captionSmall  mt-2 text-center">
                     Iteration 4
                   </p>
                 </Reveal>
@@ -600,18 +535,43 @@ const Worksheets = () => {
         </div>
       </Reveal>
 
-      {/* THE SOLUTION */}
+      {/* USER FLOW */}
       <Reveal>
-        <div className="bg-bgLight">
-          <section className={`${DEFAULT_MARGIN} mx-auto py-48`}>
+        <div className="bg-bgDark text-textWhite">
+          <section className={`${DEFAULT_MARGIN} mx-auto py-24`}>
             <Reveal>
-              <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center">
-                The Solution
-              </h1>
+              <SectionHeading title="Figuring out" description="IA" />
             </Reveal>
 
             <Reveal>
-              <p className="text-body3 text-textGrey text-center mt-6">
+              <div className="mx-auto mt-12">
+                <Image
+                  width={0}
+                  height={0}
+                  sizes="100"
+                  style={{ width: "100%", height: "auto" }}
+                  alt="mergTemplateFlow"
+                  src="/images/worksheetFlow.png"
+                />
+              </div>
+            </Reveal>
+          </section>
+        </div>
+      </Reveal>
+
+      {/* THE SOLUTION */}
+      <Reveal>
+        <div className="bg-bgLight">
+          <section className={`${DEFAULT_MARGIN} mx-auto py-32`}>
+            <Reveal>
+              <SectionHeading
+                title="Solution"
+                description="E-learning made easier"
+              />
+            </Reveal>
+
+            <Reveal>
+              <p className="text-body3 text-textGrey  mt-6">
                 Worksheets provided a bridge between teachers and students where
                 students can complete the online assignment via a simple
                 interface and teachers can review their progress and comment on
@@ -619,15 +579,58 @@ const Worksheets = () => {
               </p>
             </Reveal>
 
-            <div className="mt-16">
-              <Image
-                width={0}
-                height={0}
-                sizes="100"
-                style={{ width: "100%", height: "auto" }}
-                alt="mergTemplateFlow"
-                src="/images/worksheetSolution.png"
-              />
+            <div className="flex justify-between gap-x-6 mt-6">
+              <div
+                style={{
+                  overflow: "hidden",
+                  borderRadius: "4px",
+                  filter: "brightness(.95)",
+                }}
+              >
+                <video
+                  autoPlay
+                  style={{
+                    transform: "scale(1.01)",
+                  }}
+                  loop
+                >
+                  <source src="/videos/interactions.webm" type="video/webm" />
+                </video>
+              </div>
+              <div
+                style={{
+                  overflow: "hidden",
+                  borderRadius: "4px",
+                  filter: "brightness(.95)",
+                }}
+              >
+                <video autoPlay style={{ transform: "scale(1.01)" }} loop>
+                  <source src="/videos/login.webm" type="video/webm" />
+                </video>
+              </div>
+            </div>
+
+            <Reveal>
+              <p className="text-body3 text-textGrey  mt-6">
+                Responsive desgins were not the part of initial scope, We
+                decided to ship that to the later phase.
+              </p>
+            </Reveal>
+
+            <div className="mt-6">
+              <div className="hoverContainer rounded">
+                <Image
+                  width={0}
+                  height={0}
+                  sizes="100"
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                  }}
+                  alt="mergTemplateFlow"
+                  src="/images/worksheetDesignHandoff.png"
+                />
+              </div>
             </div>
           </section>
         </div>
@@ -636,23 +639,11 @@ const Worksheets = () => {
       {/* DESGIN HANDOFF */}
       <Reveal>
         <div className="bg-bgGrey1">
-          <section className={`${DEFAULT_MARGIN} mx-auto py-48`}>
+          <section className={`${DEFAULT_MARGIN} mx-auto py-32`}>
             <Reveal>
-              <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center">
-                Design handoff
-              </h1>
+              <SectionHeading title="Handoff" description="Working with Devs" />
             </Reveal>
 
-            <div className="mx-auto mt-12">
-              <Image
-                width={0}
-                height={0}
-                sizes="100vw"
-                style={{ width: "100%", height: "auto" }}
-                alt="worksheetDesignHandoff"
-                src="/images/worksheetDesignHandoff.png"
-              />
-            </div>
             <div className="mx-auto mt-24">
               <Image
                 width={0}
@@ -663,12 +654,6 @@ const Worksheets = () => {
                 src="/images/worksheetSolution2.png"
               />
             </div>
-
-            <Reveal>
-              <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center mt-44">
-                Thank you! Any questions?
-              </h1>
-            </Reveal>
           </section>
         </div>
       </Reveal>

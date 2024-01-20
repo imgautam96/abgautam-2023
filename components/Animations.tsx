@@ -36,7 +36,7 @@ export const Reveal = ({
     >
       <motion.div
         variants={{
-          hidden: { opacity: 0, y: 75 },
+          hidden: { opacity: 0, y: 5 },
           visible: { opacity: 1, y: 0 },
         }}
         style={{ margin: 0, padding: 0 }}

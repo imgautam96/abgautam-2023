@@ -5,6 +5,7 @@ import Footer from "../components/Footer";
 import Header from "../components/Header";
 import type { Metadata } from "next";
 import { useEffect, useState } from "react";
+import { useCustomPointer } from "@/hooks/useCustomPointer";
 
 export const metadata: Metadata = {
   title: "Abhishek Gautam",
@@ -35,6 +36,8 @@ export default function RootLayout({
     };
   }, []);
 
+  useCustomPointer();
+
   const isScrollTopVisible = scrollHeight > 700;
 
   return (
@@ -46,7 +49,7 @@ export default function RootLayout({
       <head>
         <title>Abhishek Gautam</title>
       </head>
-      <body className="font-robotoMono bg-bgLight ">
+      <body className="font-rajdhani bg-bgLight ">
         <Header />
         {children}
         {isScrollTopVisible && (
@@ -73,6 +76,8 @@ export default function RootLayout({
           </button>
         )}
         <Footer />
+        <div className="cursor"></div>
+        <div className="cursor2"></div>
       </body>
     </html>
   );

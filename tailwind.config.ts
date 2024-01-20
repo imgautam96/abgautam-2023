@@ -26,6 +26,7 @@ const config: Config = {
       bgLight: "#F4F4F4",
       bgBlack: "#272727",
       bgPureWhite: "#FFFFFF",
+      bgDark: "#181818",
       // CASE STUDIES
       caseStudiesMergDefault: "#273E8C",
       caseStudiesMergLight: "#EAEBEF",
@@ -48,19 +49,26 @@ const config: Config = {
     fontSize: {
       // HEADING
       headingLarge: [
-        "2.5rem",
+        "3.5rem",
         {
-          fontWeight: 300,
-          lineHeight: "2.5rem",
-          letterSpacing: "-0.075rem",
+          fontWeight: 400,
+          lineHeight: "3.75rem",
+          letterSpacing: "-0.105rem",
         },
       ],
       headingMedium: [
         "2rem",
         {
-          fontWeight: 300,
-          lineHeight: "3rem",
+          fontWeight: 400,
+          lineHeight: "3.75rem",
           letterSpacing: "-0.06rem",
+        },
+      ],
+      headingSmall: [
+        "0.875rem",
+        {
+          fontWeight: 600,
+          lineHeight: "0.875rem",
         },
       ],
 
@@ -69,6 +77,7 @@ const config: Config = {
         {
           fontWeight: 400,
           lineHeight: "2rem",
+          letterSpacing: "-0.03375rem",
         },
       ],
       // BODY
@@ -82,14 +91,14 @@ const config: Config = {
       body2: [
         "1.125rem",
         {
-          fontWeight: 400,
-          lineHeight: "1.6875rem",
+          fontWeight: 500,
+          lineHeight: "1.5rem",
         },
       ],
       body3: [
         "0.875rem",
         {
-          fontWeight: 400,
+          fontWeight: 500,
           lineHeight: "1.3125rem",
         },
       ],
@@ -98,14 +107,14 @@ const config: Config = {
       caption: [
         "0.875rem",
         {
-          fontWeight: 400,
+          fontWeight: 600,
           lineHeight: "1.125rem",
         },
       ],
       captionSmall: [
         "0.75rem",
         {
-          fontWeight: 400,
+          fontWeight: 600,
           lineHeight: "1",
         },
       ],
@@ -119,7 +128,7 @@ const config: Config = {
     },
     fontFamily: {
       IBM: "IBM Plex Mono, sans-serif",
-      robotoMono: "Roboto Mono, sans-serif",
+      rajdhani: "Rajdhani, sans-serif",
     },
     boxShadow: {
       defaultBoxShadow: "0px 4px 30px 0px rgba(0, 0, 0, 0.24)",
@@ -134,6 +143,13 @@ const config: Config = {
         typeWriter: {
           "0%": { width: "0", visibility: "hidden" },
           "100%": { width: "100%", visibility: "visible" },
+        },
+        carousel: {
+          "0%": { transform: "translateX(0)" },
+          "25%": { transform: "translateX(-1000px)" },
+          "50%": { transform: "translateX(-2000px)" },
+          "75%": { transform: "translateX(-3000px)" },
+          "100%": { transform: "translateX(0)" },
         },
         // zoom: {
         //   "0%": { transform: "scale(1.1)" },

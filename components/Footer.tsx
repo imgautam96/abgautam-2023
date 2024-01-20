@@ -5,29 +5,29 @@ import { Reveal } from "./Animations";
 
 const Footer = () => {
   return (
-    <div className="bg-bgBlack">
+    <div className="bg-bgDark">
       <div
-        className={` ${DEFAULT_MARGIN} flex items-center justify-between text-textGrey mx-auto`}
+        className={` ${DEFAULT_MARGIN}  flex items-center justify-between text-textGrey mx-auto`}
       >
-        <div className="flex flex-col">
-          <div className="w-full  font-bold mt-16">
+        <div className="text-center w-full">
+          <div className="font-bold mt-16">
             <Reveal>
-              <h1 className="w-full  text-headingMedium font-IBM uppercase text-textWhite">
-                Ready to collaborate? Let's get in touch.
+              <h1 className="md:text-headingLarge xs:text-headingMedium font-IBM  text-textWhite">
+                Lets Connect!
               </h1>
             </Reveal>
           </div>
-          <div className="flex mt-3 flex-col md:flex-row md:justify-between">
+          <div>
             <Reveal>
-              <p className="w-full md:w-[81%] text-body3 ">
-                To explore more about my work and upcoming projects, please
-                reach out via email and I'll be delighted to connect with you.
+              <p className="md:w-96 xs:w-80 text-body3 text-textGrey md:mt-6 xs:mt-2 mx-auto">
+                If you have any queries, please feel free to reach out via email
+                and I'll be delighted to connect with you.
               </p>
             </Reveal>
-            <div className=" pt-6 md:pt-0 ">
+            <div className="pt-6 md:pt-0 mt-6">
               <Reveal>
                 <Link href="mailto:abgautam.design@gmail.com">
-                  <button className="p-2 w-28 text-caption text-brandPrimary bg-brandSecondary2 rounded-sm hover:bg-bgLight hover:text-textBlack transition">
+                  <button className="p-2 w-28 text-caption text-textWhite bg-brandPrimary rounded-sm hover:bg-bgLight hover:text-textBlack transition">
                     Reach out
                   </button>
                 </Link>
@@ -36,27 +36,28 @@ const Footer = () => {
           </div>
           <Reveal>
             <div className="flex flex-col">
-              <div className="flex mt-16 mb-6 flex-row items-center justify-between">
-                <div className="">
-                  <Image
-                    src="/svgs/logoFooter.svg"
-                    width={200}
-                    height={24}
-                    alt="Linkedin"
-                  />
+              <hr className="  mt-16" />
+              <div className="flex mt-6 mb-6 flex-row items-center justify-between">
+                <div>
+                  <h3 className="text-brandPrimary text-body2 text-left md:block xs:hidden">
+                    Abhishek Gautam
+                  </h3>
+                  <p className="text-UI2 text-body3 mt-2  xs:text-left">
+                    © 2023 abgautam. All Rights Reserved.
+                  </p>
                 </div>
 
                 <div className="flex items-center gap-12">
                   <div className="flex gap-6">
                     <Link
                       href={"/about"}
-                      className="hidden md:block cursor-pointer text-caption hover:text-white "
+                      className="hidden md:block cursor-pointer text-caption hover:text-textWhite transition"
                     >
                       About
                     </Link>
                     <Link
-                      href="resume.pdf"
-                      className="hidden md:block cursor-pointer text-caption hover:text-white "
+                      href="https://drive.google.com/file/d/1mLxihRoDdtMH5847oYR9s6hscvCh9ssE/view?usp=sharing"
+                      className="hidden md:block cursor-pointer text-caption hover:text-textWhite transition"
                     >
                       Resume
                     </Link>
@@ -139,10 +140,6 @@ const Footer = () => {
                   </div>
                 </div>
               </div>
-              <hr className="border-textGrey" />
-              <p className="w-full text-center mt-6 mb-3 text-captionSmall">
-                Copyright © 2023 abgautam - All Rights Reserved.
-              </p>
             </div>
           </Reveal>
         </div>
