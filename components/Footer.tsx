@@ -43,7 +43,7 @@ const Footer = () => {
                     Abhishek Gautam
                   </h3>
                   <p className="text-UI2 text-body3 mt-2  xs:text-left">
-                    © 2023 abgautam. All Rights Reserved.
+                    © 2024 abgautam. All Rights Reserved.
                   </p>
                 </div>
 

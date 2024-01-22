@@ -33,14 +33,18 @@ const Worksheets = () => {
             </Reveal>
           </div>
           <div className="md:w-6/12 relative md:left-12 md:block xs:hidden">
-            <Image
-              src="/images/featured2.png"
-              width={0}
-              height={0}
-              sizes="100"
-              style={{ width: "100%", height: "auto" }}
-              alt="merg1"
-            />
+            <Reveal>
+              <div>
+                <Image
+                  src="/images/featured2.png"
+                  width={0}
+                  height={0}
+                  sizes="100"
+                  style={{ width: "100%", height: "auto" }}
+                  alt="merg1"
+                />
+              </div>
+            </Reveal>
           </div>
         </section>
       </div>
@@ -68,14 +72,16 @@ const Worksheets = () => {
               </Reveal>
             </div>
 
-            <div
-              className="md:py-0 xs:py-6"
-              style={{ overflow: "hidden", borderRadius: "4px" }}
-            >
-              <video autoPlay style={{ transform: "scale(1.01)" }} loop>
-                <source src="/videos/intro.webm" type="video/webm" />
-              </video>
-            </div>
+            <Reveal>
+              <div
+                className="md:py-0 xs:py-6"
+                style={{ overflow: "hidden", borderRadius: "4px" }}
+              >
+                <video autoPlay style={{ transform: "scale(1.01)" }} loop>
+                  <source src="/videos/intro.webm" type="video/webm" />
+                </video>
+              </div>
+            </Reveal>
           </div>
           <div className="md:w-[36%]">
             <Reveal>
@@ -156,13 +162,6 @@ const Worksheets = () => {
             </Reveal>
           </div>
         </div>
-
-        <Reveal>
-          <p className="mt-48  text-supportRed text-body3 text-center">
-            Note: Due to non-disclosure agreement, I am limited in the amount of
-            work I can present.
-          </p>
-        </Reveal>
       </section>
 
       {/* Experience better */}
@@ -253,14 +252,18 @@ const Worksheets = () => {
               </p>
             </Reveal>
             <div className="mt-16">
-              <Image
-                width={0}
-                height={0}
-                sizes="100"
-                style={{ width: "100%", height: "auto" }}
-                alt="mergTemplateFlow"
-                src="/images/worksheetCompetitor.png"
-              />
+              <Reveal>
+                <div>
+                  <Image
+                    width={0}
+                    height={0}
+                    sizes="100"
+                    style={{ width: "100%", height: "auto" }}
+                    alt="mergTemplateFlow"
+                    src="/images/worksheetCompetitor.png"
+                  />
+                </div>
+              </Reveal>
             </div>
           </section>
         </div>

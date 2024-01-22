@@ -242,6 +242,10 @@
   stroke: white;
 }
 
+.featureContainer:hover .featureContainerImg {
+  filter: saturate(100%) !important;
+}
+
 .hoverContainer {
   overflow: hidden;
 }

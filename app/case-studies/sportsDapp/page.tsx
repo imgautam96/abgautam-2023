@@ -55,15 +55,15 @@ const SportsDapp = () => {
               </Reveal>
             </div>
 
-            <Image
-              width={0}
-              height={0}
-              className="rounded md:py-0 xs:py-6"
-              sizes="100"
-              style={{ width: "100%", height: "auto" }}
-              alt="mergTemplateFlow"
-              src="/gifs/mergPreview.gif"
-            />
+            <Reveal>
+              <div className="w-full bg-[#000]">
+                <div className="w-[27%] mx-auto ">
+                  <video autoPlay loop>
+                    <source src="/videos/sportsdapp.mp4" type="video/mp4" />
+                  </video>
+                </div>
+              </div>
+            </Reveal>
           </div>
           <div className="md:w-[36%]">
             <Reveal>
@@ -163,14 +163,20 @@ const SportsDapp = () => {
             </div>
 
             <div className="md:w-2/12">
-              <Image
-                width={0}
-                height={0}
-                sizes="100"
-                style={{ width: "100%", height: "auto", borderRadius: "20px" }}
-                alt="sportsProblem"
-                src="/images/sportsProblem.jpg"
-              />
+              <Reveal>
+                <Image
+                  width={0}
+                  height={0}
+                  sizes="100"
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                    borderRadius: "20px",
+                  }}
+                  alt="sportsProblem"
+                  src="/images/sportsProblem.jpg"
+                />
+              </Reveal>
             </div>
           </section>
         </div>
@@ -233,23 +239,25 @@ const SportsDapp = () => {
       </div>
 
       {/* FIGURING OUT */}
-      <Reveal>
-        <section className={`${DEFAULT_MARGIN} mx-auto py-48`}>
+      <section className={`${DEFAULT_MARGIN} mx-auto py-48`}>
+        <Reveal>
           <SectionHeading title="Figuring out" description="Exploring the UI" />
-          <div>
-            <Reveal>
-              <p className="text-body3 text-textGrey mt-6 ">
-                After conducting market research, Without wasting any more time
-                on wireframing, We started out early on visual mockups since we
-                had very limited time constraints for the project.
-                <br />
-                <br /> Below are the progression of design iterations for new
-                visual style.
-              </p>
-            </Reveal>
-          </div>
+        </Reveal>
+        <div>
+          <Reveal>
+            <p className="text-body3 text-textGrey mt-6 ">
+              After conducting market research, Without wasting any more time on
+              wireframing, We started out early on visual mockups since we had
+              very limited time constraints for the project.
+              <br />
+              <br /> Below are the progression of design iterations for new
+              visual style.
+            </p>
+          </Reveal>
+        </div>
 
-          <div className="mt-16">
+        <div className="mt-16">
+          <Reveal>
             <Image
               src="/images/sportsFiguring.png"
               width={0}
@@ -258,9 +266,9 @@ const SportsDapp = () => {
               style={{ width: "100%", height: "auto" }}
               alt="sportsFindings"
             />
-          </div>
-        </section>
-      </Reveal>
+          </Reveal>
+        </div>
+      </section>
 
       {/* OLD/NEW UI */}
 
@@ -393,15 +401,6 @@ const SportsDapp = () => {
           </section>
         </div>
       </Reveal>
-
-      {/* THANK YOU */}
-      <div className="bg-bgGrey1 py-32">
-        <Reveal>
-          {/* <h1 className="text-headingMedium text-brandPrimary font-IBM uppercase text-center ">
-            Thank you! Any questions?
-          </h1> */}
-        </Reveal>
-      </div>
     </>
   );
 };

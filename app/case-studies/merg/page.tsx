@@ -73,15 +73,19 @@ const Merg = () => {
               </Reveal>
             </div>
 
-            <Image
-              width={0}
-              height={0}
-              className="rounded md:py-0 xs:py-6"
-              sizes="100"
-              style={{ width: "100%", height: "auto" }}
-              alt="mergTemplateFlow"
-              src="/gifs/mergPreview.gif"
-            />
+            <Reveal>
+              <div>
+                <Image
+                  width={0}
+                  height={0}
+                  className="rounded md:py-0 xs:py-6"
+                  sizes="100"
+                  style={{ width: "100%", height: "auto" }}
+                  alt="mergTemplateFlow"
+                  src="/gifs/mergPreview.gif"
+                />
+              </div>
+            </Reveal>
           </div>
           <div className="md:w-[36%]">
             <Reveal>
@@ -213,16 +217,18 @@ const Merg = () => {
               </Reveal>
             </div>
 
-            <div>
-              <Image
-                src="/svgs/illustration-mountain.svg"
-                width={0}
-                height={0}
-                sizes="100"
-                style={{ width: "100%", height: "auto" }}
-                alt="merg1"
-              />
-            </div>
+            <Reveal>
+              <div>
+                <Image
+                  src="/svgs/illustration-mountain.svg"
+                  width={0}
+                  height={0}
+                  sizes="100"
+                  style={{ width: "100%", height: "auto" }}
+                  alt="merg1"
+                />
+              </div>
+            </Reveal>
           </section>
         </div>
       </div>
@@ -487,14 +493,18 @@ const Merg = () => {
             />
           </Reveal>
 
-          <Image
-            width={0}
-            height={0}
-            sizes="100"
-            style={{ width: "100%", height: "auto" }}
-            alt="mergTemplateFlow"
-            src="/images/templateExperience.png"
-          />
+          <Reveal>
+            <div>
+              <Image
+                width={0}
+                height={0}
+                sizes="100"
+                style={{ width: "100%", height: "auto" }}
+                alt="mergTemplateFlow"
+                src="/images/templateExperience.png"
+              />
+            </div>
+          </Reveal>
         </section>
       </div>
 
