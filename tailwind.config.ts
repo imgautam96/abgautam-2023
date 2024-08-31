@@ -17,16 +17,14 @@ const config: Config = {
     },
     colors: {
       // BRAND
-      brandPrimary: "#57705C",
-      brandSecondary1: "#A0C0A8",
-      brandSecondary2: "#BDD1C2",
+      brandPrimary: "#B65340",
+      brandSecondary1: "#123DEC",
+      brandSecondary2: "#123DEC",
       // BACKGROUND
-      bgGrey1: "#EDEDED",
-      bgGrey2: "#E3E3E3",
-      bgLight: "#F4F4F4",
-      bgBlack: "#272727",
-      bgPureWhite: "#FFFFFF",
-      bgDark: "#181818",
+      bgLight: "#F3EBE5",
+      bgBlack: "#2C2C2C",
+      bgPureWhite: "#F3EBE5",
+      bgDark: "#2C2C2C",
       // CASE STUDIES
       caseStudiesMergDefault: "#273E8C",
       caseStudiesMergLight: "#EAEBEF",
@@ -39,21 +37,22 @@ const config: Config = {
       supportOrange: "#E9B12F",
       supportRed: "#FF3A50",
       // TEXT
-      textBlack: "#272727",
-      textGrey: "#A6A6A6",
-      textWhite: "#FFFFFF",
+      textBlack: "#2C2C2C",
+      textGrey: "#808080",
+      textWhite: "#F3EBE5",
       // UI
       UI1: "#F4F4F4",
       UI2: "#E0E0E0",
+      UIBlack:"#282828"
     },
     fontSize: {
       // HEADING
       headingLarge: [
-        "3.5rem",
+        "6rem",
         {
           fontWeight: 400,
-          lineHeight: "3.75rem",
-          letterSpacing: "-0.105rem",
+          lineHeight: '6rem',
+          letterSpacing: "0rem",
         },
       ],
       headingMedium: [
@@ -61,7 +60,7 @@ const config: Config = {
         {
           fontWeight: 400,
           lineHeight: "3.75rem",
-          letterSpacing: "-0.06rem",
+          letterSpacing: "0rem",
         },
       ],
       headingSmall: [
@@ -69,6 +68,7 @@ const config: Config = {
         {
           fontWeight: 600,
           lineHeight: "0.875rem",
+          letterSpacing: "0rem",
         },
       ],
 
@@ -77,7 +77,7 @@ const config: Config = {
         {
           fontWeight: 400,
           lineHeight: "2rem",
-          letterSpacing: "-0.03375rem",
+          letterSpacing: "0rem",
         },
       ],
       // BODY
@@ -89,16 +89,16 @@ const config: Config = {
         },
       ],
       body2: [
-        "1.125rem",
+        "1.5rem",
         {
-          fontWeight: 500,
-          lineHeight: "1.5rem",
+          fontWeight: 400,
+          lineHeight: "2.25rem",
         },
       ],
       body3: [
-        "0.875rem",
+        "0.75rem",
         {
-          fontWeight: 500,
+          fontWeight: 400,
           lineHeight: "1.3125rem",
         },
       ],
@@ -127,11 +127,17 @@ const config: Config = {
       ],
     },
     fontFamily: {
-      IBM: "IBM Plex Mono, sans-serif",
-      rajdhani: "Rajdhani, sans-serif",
+      primary:'DM Serif Display, sans-serif',
+      secondary:'JetBrains Mono, sans-serif',
+      // IBM: "IBM Plex Mono, sans-serif",
+      // rajdhani: "Rajdhani, sans-serif",
     },
     boxShadow: {
-      defaultBoxShadow: "0px 4px 30px 0px rgba(0, 0, 0, 0.24)",
+      defaultBoxShadow: "-8px 14px 24px 8px rgba(0, 0, 0, 0.06)",
+      bottomShadowBox:'0px 0px 16px 8px rgba(0, 0, 0, 0.07)'
+    },
+    borderRadius:{
+      defaultBorderRadius: "24px"
     },
     extend: {
       backgroundImage: {
@@ -151,11 +157,21 @@ const config: Config = {
           "75%": { transform: "translateX(-3000px)" },
           "100%": { transform: "translateX(0)" },
         },
+        expand: {
+          "0%": {transform: 'translateY(0)'},
+          "50%": {transform: 'translateY(5px)'},
+          "100%": {transform: 'translateY(0)'},
+
+        }
         // zoom: {
         //   "0%": { transform: "scale(1.1)" },
         //   "100%": { transform: "scale(1)" },
         // },
       },
+
+      animation: {
+        expand: 'expand 1s ease-in-out infinite',
+      }
     },
   },
   plugins: [],

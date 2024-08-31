@@ -27,6 +27,13 @@ const Merg = () => {
               <SectionHeading
                 title="Merg"
                 titleColor="text-textGrey"
+                titleProps={{
+                  lineHeight: "2.25rem",
+                  fontSize: "1.5rem",
+                  fontWeight: "500",
+                  textTransform: "capitalize",
+                }}
+                headingProps={{ lineHeight: "3rem" }}
                 description="Simplified advisor virtual collaboration "
               />
             </Reveal>
@@ -61,7 +68,9 @@ const Merg = () => {
           <div className="md:w-[60%] flex flex-col justify-between">
             <div>
               <Reveal>
-                <h1 className="text-subHeading font-IBM  uppercase">Intro</h1>
+                <h1 className="text-subHeading font-primary  uppercase">
+                  Intro
+                </h1>
               </Reveal>
               <Reveal>
                 <p className="text-body3 mt-3 text-textGrey">
@@ -74,13 +83,17 @@ const Merg = () => {
             </div>
 
             <Reveal>
-              <div>
+              <div style={{ overflow: "hidden" }}>
                 <Image
                   width={0}
                   height={0}
-                  className="rounded md:py-0 xs:py-6"
+                  className="md:py-0 xs:py-6 rounded-[8px] shadow-defaultBoxShadow"
                   sizes="100"
-                  style={{ width: "100%", height: "auto" }}
+                  style={{
+                    width: "100%",
+                    height: "auto",
+                    transform: "scale(1.003)",
+                  }}
                   alt="mergTemplateFlow"
                   src="/gifs/mergPreview.gif"
                 />
@@ -89,12 +102,14 @@ const Merg = () => {
           </div>
           <div className="md:w-[36%]">
             <Reveal>
-              <h1 className="text-subHeading font-IBM uppercase">My Role</h1>
+              <h1 className="text-subHeading font-primary uppercase">
+                My Role
+              </h1>
             </Reveal>
 
             <Reveal>
               <p className="text-captionSmall text-brandPrimary mt-4">
-                Product Design | Research | IA | UX Copy | Prototyping
+                Product Design | IA | UX Copy | Prototyping
               </p>
             </Reveal>
             <Reveal>
@@ -108,7 +123,7 @@ const Merg = () => {
             </Reveal>
 
             <Reveal>
-              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+              <h1 className="text-subHeading font-primary mt-12 uppercase">
                 Time frame
               </h1>
             </Reveal>
@@ -120,7 +135,7 @@ const Merg = () => {
             </Reveal>
 
             <Reveal>
-              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+              <h1 className="text-subHeading font-primary mt-12 uppercase">
                 Tools
               </h1>
             </Reveal>
@@ -178,7 +193,7 @@ const Merg = () => {
         </div>
 
         <Reveal>
-          <p className="mt-48  text-supportRed text-body3 text-center">
+          <p className="mt-48  text-brandPrimary text-body3 text-center">
             Note: Due to non-disclosure agreement, I am limited in the amount of
             work I can present.
           </p>
@@ -186,7 +201,7 @@ const Merg = () => {
       </section>
 
       {/* Experience better */}
-      <div className="bg-bgGrey1 py-44">
+      <div className="bg-bgLight py-44">
         <div>
           <section
             className={`max-w-5xl lg:px-8 sm:px-16 xs:w-full mx-auto xs:p-6 md:p-0`}
@@ -200,7 +215,7 @@ const Merg = () => {
           >
             <div className="md:w-[28%]">
               <Reveal>
-                <h1 className="font-IBM text-textBlack text-body2  uppercase">
+                <h1 className="font-primary text-textBlack text-body2  uppercase">
                   How can we make advisors experience better?
                 </h1>
               </Reveal>
@@ -241,8 +256,8 @@ const Merg = () => {
             <SectionHeading title="Diving in" description="Goals" />
           </Reveal>
           <Reveal>
-            <div>
-              <p className=" text-subHeading  mt-6 font-IBM  mx-auto  uppercase">
+            <div className="shadow-defaultBoxShadow rounded-defaultBorderRadius w-full p-12 bg-UIBlack flex justify-center items-center">
+              <p className=" text-headingMedium text-center  mt-6 font-primary italic leading-[48px] w-10/12">
                 “Create an experience that reduces manual effort and saves
                 advisor time.”
               </p>
@@ -258,7 +273,7 @@ const Merg = () => {
             <SectionHeading title="Figuring out" description="Research" />
           </Reveal>
           <Reveal>
-            <h1 className="text-subHeading font-IBM uppercase mt-4">
+            <h1 className="text-subHeading font-primary uppercase mt-4">
               Initial Discoveries
             </h1>
           </Reveal>
@@ -274,7 +289,7 @@ const Merg = () => {
           </Reveal>
 
           <Reveal>
-            <h1 className="text-subHeading font-IBM mt-12 uppercase">
+            <h1 className="text-subHeading font-primary mt-12 uppercase">
               Key Findings
             </h1>
           </Reveal>
@@ -286,13 +301,13 @@ const Merg = () => {
               }}
               className=" flex md:flex-row justify-between items-center p-12 mt-3 gap-12 xs:flex-col xs:gap-y-6 "
             >
-              <div className="h-[220px] md:w-[220px] xs:w-full px-4 bg-bgGrey2 flex justify-center  items-center text-brandPrimary">
+              <div className="h-[220px] shadow-defaultBoxShadow rounded-defaultBorderRadius md:w-[210px] xs:w-full px-4 bg- flex justify-center  items-center text-body3 text-textBlack text-center">
                 Inefficient use of advisor’s time.
               </div>
-              <div className="h-[220px] md:w-[220px] xs:w-full px-4 bg-bgGrey2 flex justify-center  items-center text-brandPrimary">
+              <div className="h-[220px] shadow-defaultBoxShadow rounded-defaultBorderRadius md:w-[210px] xs:w-full px-4 bg-bgLight flex justify-center  items-center text-body3 text-textBlack text-center">
                 Repetitive unnecessary actions leading to frustrations.
               </div>
-              <div className="h-[220px] md:w-[220px] xs:w-full px-4 bg-bgGrey2 flex justify-center  items-center text-brandPrimary">
+              <div className="h-[220px] shadow-defaultBoxShadow rounded-defaultBorderRadius md:w-[210px] xs:w-full px-4 bg-bgLight flex justify-center  items-center text-body3 text-textBlack text-center">
                 Difficulty in managing multiple meetings, agendas and content.
               </div>
             </div>
@@ -320,7 +335,7 @@ const Merg = () => {
                 />
               </div>
               <div className="md:w-5/12">
-                <h2 className="text-subHeading font-IBM uppercase">
+                <h2 className="text-subHeading font-primary uppercase">
                   Initial Concept
                 </h2>
                 <p className="text-body3 text-textGrey mt-6 ">
@@ -337,7 +352,9 @@ const Merg = () => {
           <Reveal>
             <div className="flex md:flex-row xs:flex-col gap-12 justify-between mt-24">
               <div className="md:w-5/12">
-                <h2 className="text-subHeading font-IBM uppercase">Flow-1</h2>
+                <h2 className="text-subHeading font-primary uppercase">
+                  Flow-1
+                </h2>
                 <p className="text-body3 text-textGrey mt-6 ">
                   Steps included in flow 1: <br />
                   <br />
@@ -356,6 +373,7 @@ const Merg = () => {
                   width={0}
                   height={0}
                   sizes="100"
+          
                   style={{ width: "100%", height: "auto" }}
                   alt="merg1"
                 />
@@ -371,12 +389,15 @@ const Merg = () => {
                   width={0}
                   height={0}
                   sizes="100"
+           
                   style={{ width: "100%", height: "auto" }}
                   alt="merg1"
                 />
               </div>
               <div className="md:w-5/12">
-                <h2 className="text-subHeading font-IBM uppercase">Flow-2</h2>
+                <h2 className="text-subHeading font-primary uppercase">
+                  Flow-2
+                </h2>
                 <p className="text-body3 mt-6 text-textGrey">
                   Steps included in flow 2:
                   <br />
@@ -398,7 +419,9 @@ const Merg = () => {
           <Reveal>
             <div className="flex md:flex-row xs:flex-col gap-12 justify-between mt-24">
               <div className="md:w-5/12">
-                <h2 className="text-subHeading font-IBM uppercase">Flow-3</h2>
+                <h2 className="text-subHeading font-primary uppercase">
+                  Flow-3
+                </h2>
                 <p className="text-body3 mt-6 text-textGrey">
                   Steps included in flow 2:
                   <br />
@@ -418,6 +441,7 @@ const Merg = () => {
                   width={0}
                   height={0}
                   sizes="100"
+          
                   style={{ width: "100%", height: "auto" }}
                   alt="merg1"
                 />
@@ -438,13 +462,10 @@ const Merg = () => {
             <p className="text-body3 text-textGrey mt-12">
               We tested the above flows with our initial test users via
               prototype and later on in the UAT environment and learned that
-              most of them were able to easily use flow 1 and 2.
-            </p>
-
-            <p className="text-body3 text-textGrey mt-12">
-              To simplify things even further, We combined flow 1 and 2 and
-              created an intermediate flow which we called it as “flow 1.5” and
-              tested it again with the users.
+              most of them were able to easily use flow 1 and 2. To simplify
+              things even further, We combined flow 1 and 2 and created an
+              intermediate flow which we called it as “flow 1.5” and tested it
+              again with the users.
             </p>
 
             <div className="mx-auto mt-12">

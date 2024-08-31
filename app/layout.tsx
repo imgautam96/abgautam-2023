@@ -49,13 +49,13 @@ export default function RootLayout({
       <head>
         <title>Abhishek Gautam</title>
       </head>
-      <body className="font-rajdhani bg-bgLight ">
+      <body className="font-secondary bg-bgLight ">
         <Header />
         {children}
         {isScrollTopVisible && (
           <button
             onClick={scrollTop}
-            className="p-4 z-50 bg-bgGrey2 rounded-[2px] border border-UI2 fixed bottom-12 right-16"
+            className="p-4 z-50 bg-bgLight fixed bottom-12 right-16 rounded-defaultBorderRadius shadow-defaultBoxShadow transition border-2 border-[transparent] hover:border-brandPrimary cursor-pointer"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -67,7 +67,7 @@ export default function RootLayout({
             >
               <path
                 d="M5 0.666504V11.3332M5 11.3332L9 7.33317M5 11.3332L1 7.33317"
-                stroke="#57705C"
+                stroke="#B65340"
                 stroke-width="1.3"
                 stroke-linecap="round"
                 stroke-linejoin="round"
@@ -76,8 +76,8 @@ export default function RootLayout({
           </button>
         )}
         <Footer />
-        <div className="cursor"></div>
-        <div className="cursor2"></div>
+        {/* <div className="cursor"></div> */}
+        {/* <div className="cursor2"></div> */}
       </body>
     </html>
   );

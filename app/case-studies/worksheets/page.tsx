@@ -27,6 +27,13 @@ const Worksheets = () => {
               <SectionHeading
                 title="Worksheets"
                 titleColor="text-textGrey"
+                titleProps={{
+                  lineHeight: "2.25rem",
+                  fontSize: "1.5rem",
+                  fontWeight: "500",
+                  textTransform: "capitalize",
+                }}
+                headingProps={{ lineHeight: "3rem" }}
                 description="An E-Learning platform 
                 for school students"
               />
@@ -59,7 +66,7 @@ const Worksheets = () => {
           <div className="md:w-[60%] flex flex-col justify-between">
             <div>
               <Reveal>
-                <h1 className="text-subHeading font-IBM  uppercase">Intro</h1>
+                <h1 className="text-subHeading font-primary  uppercase">Intro</h1>
               </Reveal>
               <Reveal>
                 <p className="text-body3 mt-3 text-textGrey">
@@ -85,7 +92,7 @@ const Worksheets = () => {
           </div>
           <div className="md:w-[36%]">
             <Reveal>
-              <h1 className="text-subHeading font-IBM  uppercase">My Role</h1>
+              <h1 className="text-subHeading font-primary  uppercase">My Role</h1>
             </Reveal>
 
             <Reveal>
@@ -95,13 +102,14 @@ const Worksheets = () => {
             </Reveal>
             <Reveal>
               <p className="text-body3 mt-2 text-textGrey">
-                In span of 3 months, I conducted research, Competitive analysis,
-                user flows, wireframes and delivered the final designs.
+                As a UI/UX Designer, I designed and managed the UX of worksheets
+                and performed ideations, discoveries and interaction design
+                through my journey.
               </p>
             </Reveal>
 
             <Reveal>
-              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+              <h1 className="text-subHeading font-primary mt-12 uppercase">
                 Time frame
               </h1>
             </Reveal>
@@ -114,7 +122,7 @@ const Worksheets = () => {
             </Reveal>
 
             <Reveal>
-              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+              <h1 className="text-subHeading font-primary mt-12 uppercase">
                 Tools
               </h1>
             </Reveal>
@@ -166,14 +174,14 @@ const Worksheets = () => {
 
       {/* Experience better */}
       <Reveal>
-        <div className="bg-bgGrey1 py-32">
+        <div className="bg-bgLight py-32">
           <section className={`${DEFAULT_MARGIN} mx-auto   mt-12`}>
             <Reveal>
               <SectionHeading title="Diving in" description="The Challenge" />
             </Reveal>
 
             <Reveal>
-              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+              <h1 className="text-subHeading font-primary mt-12 uppercase">
                 Architecture
               </h1>
             </Reveal>
@@ -186,7 +194,7 @@ const Worksheets = () => {
             </Reveal>
 
             <Reveal>
-              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+              <h1 className="text-subHeading font-primary mt-12 uppercase">
                 SMall team
               </h1>
             </Reveal>
@@ -199,7 +207,7 @@ const Worksheets = () => {
             </Reveal>
 
             <Reveal>
-              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+              <h1 className="text-subHeading font-primary mt-12 uppercase">
                 Managing with less content
               </h1>
             </Reveal>
@@ -223,11 +231,10 @@ const Worksheets = () => {
             <SectionHeading title="Diving in" description="Goals" />
           </Reveal>
           <Reveal>
-            <div>
-              <p className=" text-subHeading  mt-6 font-IBM  mx-auto  uppercase">
-                “to provide students, parents and teachers a platform to
-                communicate, analyze, learn and evaluate students progress via
-                daily sheets ( worksheets ) online and offline.”
+          <div className="shadow-defaultBoxShadow rounded-defaultBorderRadius w-full p-12 bg-UIBlack flex justify-center items-center">
+          <p className=" text-headingMedium text-center  mt-6 font-primary italic leading-[48px] w-10/12">
+                “Create a space for students, parents, and teachers to learn and
+                track student progress”
               </p>
             </div>
           </Reveal>
@@ -235,7 +242,7 @@ const Worksheets = () => {
       </div>
       {/* COMPETITOR */}
       <Reveal>
-        <div className="bg-bgGrey1">
+        <div className="bg-bgLight">
           <section className={`${DEFAULT_MARGIN} mx-auto py-36 `}>
             <Reveal>
               <SectionHeading
@@ -312,7 +319,7 @@ const Worksheets = () => {
             </Reveal>
 
             <Reveal>
-              <h1 className="text-subHeading text-textBlack font-IBM uppercase mt-16">
+              <h1 className="text-subHeading text-textBlack font-primary uppercase mt-16">
                 Iterations
               </h1>
             </Reveal>
@@ -382,7 +389,7 @@ const Worksheets = () => {
             </Reveal>
 
             <Reveal>
-              <h1 className="text-subHeading text-textBlack font-IBM uppercase mt-16">
+              <h1 className="text-subHeading text-textBlack font-primary uppercase mt-16">
                 Discarded ideas
               </h1>
             </Reveal>
@@ -641,7 +648,7 @@ const Worksheets = () => {
 
       {/* DESGIN HANDOFF */}
       <Reveal>
-        <div className="bg-bgGrey1">
+        <div className="bg-bgLight">
           <section className={`${DEFAULT_MARGIN} mx-auto py-32`}>
             <Reveal>
               <SectionHeading title="Handoff" description="Working with Devs" />

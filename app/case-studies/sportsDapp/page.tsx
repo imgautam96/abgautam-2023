@@ -22,11 +22,18 @@ const SportsDapp = () => {
         <section
           className={`${DEFAULT_MARGIN} mx-auto flex md:py-96 xs:py-40 justify-between items-center text-textWhite `}
         >
-          <div className="md:w-5/12  relative  ">
+          <div className="md:w-5/12 relative">
             <Reveal>
               <SectionHeading
                 title="Sports d app"
                 titleColor="text-textGrey"
+                titleProps={{
+                  lineHeight: "2.25rem",
+                  fontSize: "1.5rem",
+                  fontWeight: "500",
+                  textTransform: "capitalize",
+                }}
+                headingProps={{ lineHeight: "3rem" }}
                 description="Refactoring the experience for dApp"
               />
             </Reveal>
@@ -44,7 +51,7 @@ const SportsDapp = () => {
           <div className="md:w-[60%] flex flex-col justify-between">
             <div>
               <Reveal>
-                <h1 className="text-subHeading font-IBM  uppercase">Intro</h1>
+                <h1 className="text-subHeading font-primary  uppercase">Intro</h1>
               </Reveal>
               <Reveal>
                 <p className="text-body3 mt-3 text-textGrey">
@@ -67,7 +74,7 @@ const SportsDapp = () => {
           </div>
           <div className="md:w-[36%]">
             <Reveal>
-              <h1 className="text-subHeading font-IBM uppercase">My Role</h1>
+              <h1 className="text-subHeading font-primary uppercase">My Role</h1>
             </Reveal>
 
             <Reveal>
@@ -84,7 +91,7 @@ const SportsDapp = () => {
             </Reveal>
 
             <Reveal>
-              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+              <h1 className="text-subHeading font-primary mt-12 uppercase">
                 Time frame
               </h1>
             </Reveal>
@@ -97,7 +104,7 @@ const SportsDapp = () => {
             </Reveal>
 
             <Reveal>
-              <h1 className="text-subHeading font-IBM mt-12 uppercase">
+              <h1 className="text-subHeading font-primary mt-12 uppercase">
                 Tools
               </h1>
             </Reveal>
@@ -140,7 +147,7 @@ const SportsDapp = () => {
 
       {/* THE PROBLEM */}
       <Reveal>
-        <div className="bg-bgGrey1 py-32">
+        <div className="bg-bgLight py-56">
           <section
             className={`${DEFAULT_MARGIN} mx-auto flex md:flex-row xs:flex-col justify-between gap-48 items-center  mt-12`}
           >
@@ -149,7 +156,7 @@ const SportsDapp = () => {
                 <SectionHeading title="Diving in" description="The Problem" />
               </Reveal>
               <Reveal>
-                <h1 className="text-subHeading font-IBM mt-3 uppercase">
+                <h1 className="text-subHeading font-primary mt-3 uppercase">
                   Dated Interface with Navigation issues
                 </h1>
               </Reveal>
@@ -285,7 +292,7 @@ const SportsDapp = () => {
                 src="/images/sportsOLD.png"
               />
               <Reveal>
-                <h1 className="text-headingMedium font-IBM text-textBlack text-center mt-6">
+                <h1 className="text-headingMedium font-primary text-textBlack text-center mt-6">
                   Old UI
                 </h1>
               </Reveal>
@@ -308,7 +315,7 @@ const SportsDapp = () => {
                 src="/images/sportsNEW.png"
               />
               <Reveal>
-                <h1 className="text-headingMedium font-IBM text-textWhite text-center mt-6">
+                <h1 className="text-headingMedium font-primary text-textWhite text-center mt-6">
                   New UI
                 </h1>
               </Reveal>
@@ -356,10 +363,10 @@ const SportsDapp = () => {
       {/* THE SOLUTION */}
       <Reveal>
         <div
-          className="bg-bgGrey1 pt-24 md:py-[30rem] xs:py-[12rem] md:bg-contain md:h-auto xs:h-[70rem] xs:bg-cover"
+          className="bg-bgLight pt-24 md:py-[30rem] xs:py-[12rem] md:bg-contain md:h-auto xs:h-[70rem] xs:bg-cover"
           style={{
             backgroundImage: 'url("/images/sportsSolution.png")',
-
+            // backgroundPositionY: "0",
             backgroundRepeat: "no-repeat",
             backgroundPosition: "bottom",
           }}
